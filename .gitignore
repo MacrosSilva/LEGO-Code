@@ -1,0 +1,14 @@
+# dados baixados pelo preparar.py (biblioteca LDraw ~600 MB e tabelas do Rebrickable)
+dados/
+# saídas de teste e cache
+__pycache__/
+*.pyc
+_teste_verificador/
+teste_verif_*/
+manual_paginas/
+manual_imagens/
+manual.html
+folha_*.png
+# nunca publicar
+.env
+*.key

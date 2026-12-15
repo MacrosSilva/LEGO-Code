@@ -1,0 +1,12039 @@
+{
+ "meta": {
+  "fontes": {
+   "ldraw": "library.ldraw.org complete.zip (geometria oficial; medidas tiradas dela)",
+   "rebrickable": "cdn.rebrickable.com/media/downloads (elements = combinação peça+cor produzida; inventory_parts = quantidade em sets, usada como 'facilidade de achar')",
+   "bricklink_cores": "www.bricklink.com/catalogColors.asp (página pública)",
+   "bricklink_pecas": "número da peça = !KEYWORDS 'BrickLink x' do arquivo LDraw quando existe; senão o mesmo número do LDraw/Rebrickable"
+  },
+  "massa": "estimativa por volume (0,10 g + 0,065 g por placa de altura, por célula de 1 pino)"
+ },
+ "pecas": {
+  "3005": {
+   "id": "3005",
+   "grupo": "tijolo",
+   "titulo_ldraw": "Brick  1 x  1",
+   "arquivo": "3005.dat",
+   "bricklink": "3005",
+   "largura_x": 1,
+   "largura_z": 1,
+   "altura_placas": 3,
+   "origem_min": [
+    -10.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    10.0,
+    24.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.295,
+   "nome_rebrickable": "Brick 1 x 1",
+   "cores": {
+    "White": 14546,
+    "Red": 8992,
+    "Black": 8909,
+    "Yellow": 6695,
+    "Light Bluish Gray": 6619,
+    "Blue": 6275,
+    "Tan": 6145,
+    "Dark Bluish Gray": 4721,
+    "Reddish Brown": 3447,
+    "Green": 2279,
+    "Medium Nougat": 2256,
+    "Dark Tan": 2030,
+    "Orange": 1249,
+    "Trans-Clear": 1229,
+    "Dark Red": 1144,
+    "Medium Blue": 1127,
+    "Sand Green": 1091,
+    "Lime": 1008,
+    "Dark Blue": 920,
+    "Dark Orange": 835,
+    "Dark Green": 758,
+    "Sand Blue": 580,
+    "Trans-Light Blue": 568,
+    "Medium Azure": 562,
+    "Dark Brown": 517,
+    "Trans-Orange": 498,
+    "Bright Pink": 485,
+    "Olive Green": 476,
+    "Bright Light Orange": 445,
+    "Dark Turquoise": 378,
+    "Bright Light Yellow": 332,
+    "Medium Lavender": 319,
+    "Magenta": 315,
+    "Light Nougat": 288,
+    "Dark Azure": 280,
+    "Dark Pink": 250,
+    "Bright Light Blue": 168,
+    "Trans-Yellow": 118,
+    "Nougat": 104,
+    "Coral": 65,
+    "Trans-Red": 46,
+    "Bright Green": 15,
+    "Pearl Gold": 0
+   }
+  },
+  "3004": {
+   "id": "3004",
+   "grupo": "tijolo",
+   "titulo_ldraw": "Brick  1 x  2",
+   "arquivo": "3004.dat",
+   "bricklink": "3004",
+   "largura_x": 2,
+   "largura_z": 1,
+   "altura_placas": 3,
+   "origem_min": [
+    -20.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    20.0,
+    24.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.59,
+   "nome_rebrickable": "Brick 1 x 2",
+   "cores": {
+    "White": 17391,
+    "Black": 12607,
+    "Red": 12402,
+    "Yellow": 10348,
+    "Blue": 8809,
+    "Light Bluish Gray": 7220,
+    "Tan": 6081,
+    "Dark Bluish Gray": 5489,
+    "Green": 3693,
+    "Reddish Brown": 2941,
+    "Dark Tan": 1999,
+    "Orange": 1995,
+    "Lime": 1939,
+    "Dark Blue": 1530,
+    "Medium Nougat": 1452,
+    "Medium Blue": 1404,
+    "Dark Red": 1233,
+    "Sand Green": 1033,
+    "Trans-Clear": 875,
+    "Dark Green": 848,
+    "Dark Orange": 808,
+    "Olive Green": 759,
+    "Bright Light Orange": 740,
+    "Dark Azure": 735,
+    "Medium Azure": 714,
+    "Bright Pink": 612,
+    "Bright Light Yellow": 578,
+    "Magenta": 562,
+    "Dark Turquoise": 537,
+    "Bright Light Blue": 476,
+    "Medium Lavender": 409,
+    "Bright Green": 385,
+    "Dark Brown": 367,
+    "Dark Pink": 346,
+    "Sand Blue": 304,
+    "Light Nougat": 261,
+    "Coral": 227,
+    "Nougat": 111,
+    "Trans-Red": 0,
+    "Pearl Gold": 0,
+    "Trans-Light Blue": 0,
+    "Trans-Yellow": 0
+   }
+  },
+  "3622": {
+   "id": "3622",
+   "grupo": "tijolo",
+   "titulo_ldraw": "Brick  1 x  3",
+   "arquivo": "3622.dat",
+   "bricklink": "3622",
+   "largura_x": 3,
+   "largura_z": 1,
+   "altura_placas": 3,
+   "origem_min": [
+    -30.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    30.0,
+    24.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.885,
+   "nome_rebrickable": "Brick 1 x 3",
+   "cores": {
+    "White": 5284,
+    "Light Bluish Gray": 3800,
+    "Black": 3276,
+    "Red": 2791,
+    "Tan": 2570,
+    "Dark Bluish Gray": 2453,
+    "Yellow": 2394,
+    "Blue": 1943,
+    "Reddish Brown": 1524,
+    "Green": 747,
+    "Medium Nougat": 543,
+    "Sand Green": 506,
+    "Dark Orange": 323,
+    "Dark Blue": 275,
+    "Orange": 261,
+    "Lime": 256,
+    "Dark Turquoise": 224,
+    "Dark Azure": 210,
+    "Light Nougat": 199,
+    "Bright Light Blue": 168,
+    "Dark Red": 150,
+    "Olive Green": 139,
+    "Medium Blue": 135,
+    "Bright Light Yellow": 110,
+    "Bright Light Orange": 105,
+    "Medium Azure": 94,
+    "Medium Lavender": 71,
+    "Dark Pink": 68,
+    "Bright Pink": 59,
+    "Bright Green": 45,
+    "Dark Green": 24,
+    "Sand Blue": 24,
+    "Trans-Clear": 20,
+    "Magenta": 1,
+    "Dark Tan": 1,
+    "Flat Silver": 1,
+    "Nougat": 1,
+    "Trans-Red": 0,
+    "Pearl Gold": 0,
+    "Trans-Light Blue": 0,
+    "Trans-Yellow": 0
+   }
+  },
+  "3010": {
+   "id": "3010",
+   "grupo": "tijolo",
+   "titulo_ldraw": "Brick  1 x  4",
+   "arquivo": "3010.dat",
+   "bricklink": "3010",
+   "largura_x": 4,
+   "largura_z": 1,
+   "altura_placas": 3,
+   "origem_min": [
+    -40.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    40.0,
+    24.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 1.18,
+   "nome_rebrickable": "Brick 1 x 4",
+   "cores": {
+    "White": 8679,
+    "Red": 6054,
+    "Black": 5420,
+    "Yellow": 4641,
+    "Blue": 4625,
+    "Light Bluish Gray": 4233,
+    "Tan": 3182,
+    "Dark Bluish Gray": 2662,
+    "Green": 1748,
+    "Reddish Brown": 1586,
+    "Dark Blue": 917,
+    "Dark Tan": 901,
+    "Orange": 727,
+    "Medium Blue": 714,
+    "Sand Green": 662,
+    "Lime": 651,
+    "Dark Pink": 614,
+    "Dark Red": 604,
+    "Dark Green": 566,
+    "Medium Azure": 494,
+    "Medium Nougat": 475,
+    "Dark Orange": 432,
+    "Bright Light Orange": 377,
+    "Dark Turquoise": 370,
+    "Sand Blue": 366,
+    "Bright Light Yellow": 350,
+    "Trans-Clear": 315,
+    "Bright Pink": 311,
+    "Dark Azure": 303,
+    "Olive Green": 279,
+    "Light Nougat": 264,
+    "Medium Lavender": 253,
+    "Magenta": 234,
+    "Bright Light Blue": 229,
+    "Bright Green": 86,
+    "Coral": 83,
+    "Nougat": 30,
+    "Trans-Light Blue": 1,
+    "Pearl Gold": 0,
+    "Trans-Yellow": 0
+   }
+  },
+  "3009": {
+   "id": "3009",
+   "grupo": "tijolo",
+   "titulo_ldraw": "Brick  1 x  6",
+   "arquivo": "3009.dat",
+   "bricklink": "3009",
+   "largura_x": 6,
+   "largura_z": 1,
+   "altura_placas": 3,
+   "origem_min": [
+    -60.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    60.0,
+    24.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 1.77,
+   "nome_rebrickable": "Brick 1 x 6",
+   "cores": {
+    "White": 5269,
+    "Red": 3232,
+    "Black": 2913,
+    "Light Bluish Gray": 2649,
+    "Yellow": 2409,
+    "Blue": 2187,
+    "Tan": 1837,
+    "Dark Bluish Gray": 1667,
+    "Reddish Brown": 883,
+    "Dark Tan": 586,
+    "Green": 580,
+    "Medium Nougat": 540,
+    "Sand Green": 437,
+    "Dark Red": 412,
+    "Dark Orange": 337,
+    "Sand Blue": 321,
+    "Orange": 255,
+    "Olive Green": 248,
+    "Medium Azure": 232,
+    "Lime": 203,
+    "Magenta": 147,
+    "Dark Blue": 145,
+    "Bright Light Orange": 143,
+    "Dark Azure": 125,
+    "Trans-Clear": 118,
+    "Medium Lavender": 93,
+    "Dark Turquoise": 73,
+    "Dark Pink": 34,
+    "Bright Light Yellow": 27,
+    "Coral": 10,
+    "Dark Green": 6,
+    "Medium Blue": 4,
+    "Bright Green": 1,
+    "Bright Pink": 1,
+    "Light Nougat": 1,
+    "Nougat": 1,
+    "Pearl Gold": 0,
+    "Trans-Light Blue": 0,
+    "Trans-Yellow": 0
+   }
+  },
+  "3008": {
+   "id": "3008",
+   "grupo": "tijolo",
+   "titulo_ldraw": "Brick  1 x  8",
+   "arquivo": "3008.dat",
+   "bricklink": "3008",
+   "largura_x": 8,
+   "largura_z": 1,
+   "altura_placas": 3,
+   "origem_min": [
+    -80.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    80.0,
+    24.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 2.36,
+   "nome_rebrickable": "Brick 1 x 8",
+   "cores": {
+    "White": 2684,
+    "Black": 1724,
+    "Red": 1634,
+    "Light Bluish Gray": 1427,
+    "Blue": 1164,
+    "Yellow": 1079,
+    "Tan": 1077,
+    "Dark Bluish Gray": 1016,
+    "Reddish Brown": 541,
+    "Dark Tan": 194,
+    "Sand Green": 161,
+    "Green": 145,
+    "Dark Orange": 136,
+    "Olive Green": 115,
+    "Medium Nougat": 113,
+    "Dark Turquoise": 104,
+    "Dark Blue": 68,
+    "Trans-Clear": 19,
+    "Medium Lavender": 16,
+    "Dark Brown": 10,
+    "Dark Red": 6,
+    "Lime": 3,
+    "Bright Light Yellow": 3,
+    "Dark Azure": 2,
+    "Light Nougat": 2,
+    "Bright Light Blue": 2,
+    "Dark Pink": 1,
+    "Orange": 1,
+    "Dark Green": 1,
+    "Trans-Orange": 1,
+    "Magenta": 0,
+    "Pearl Gold": 0,
+    "Trans-Light Blue": 0,
+    "Trans-Yellow": 0,
+    "Medium Blue": 0
+   }
+  },
+  "6111": {
+   "id": "6111",
+   "grupo": "tijolo",
+   "titulo_ldraw": "Brick  1 x 10",
+   "arquivo": "6111.dat",
+   "bricklink": "6111",
+   "largura_x": 10,
+   "largura_z": 1,
+   "altura_placas": 3,
+   "origem_min": [
+    -100.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    100.0,
+    24.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 2.95,
+   "nome_rebrickable": "Brick 1 x 10",
+   "cores": {
+    "Black": 651,
+    "White": 630,
+    "Light Bluish Gray": 555,
+    "Dark Bluish Gray": 458,
+    "Red": 311,
+    "Tan": 295,
+    "Yellow": 151,
+    "Reddish Brown": 90,
+    "Blue": 87,
+    "Green": 67,
+    "Lime": 26,
+    "Dark Red": 24,
+    "Bright Light Yellow": 19,
+    "Dark Blue": 17,
+    "Dark Orange": 12,
+    "Bright Pink": 11,
+    "Orange": 2,
+    "Trans-Clear": 0,
+    "Medium Blue": 0,
+    "Sand Blue": 0,
+    "Sand Green": 0
+   }
+  },
+  "6112": {
+   "id": "6112",
+   "grupo": "tijolo",
+   "titulo_ldraw": "Brick  1 x 12",
+   "arquivo": "6112.dat",
+   "bricklink": "6112",
+   "largura_x": 12,
+   "largura_z": 1,
+   "altura_placas": 3,
+   "origem_min": [
+    -120.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    120.0,
+    24.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 3.54,
+   "nome_rebrickable": "Brick 1 x 12",
+   "cores": {
+    "Light Bluish Gray": 596,
+    "Black": 575,
+    "White": 498,
+    "Dark Bluish Gray": 329,
+    "Reddish Brown": 254,
+    "Tan": 251,
+    "Red": 178,
+    "Blue": 43,
+    "Medium Nougat": 30,
+    "Yellow": 29,
+    "Dark Green": 25,
+    "Medium Blue": 23,
+    "Dark Turquoise": 22,
+    "Bright Light Orange": 14,
+    "Dark Brown": 6,
+    "Magenta": 4,
+    "Medium Lavender": 4,
+    "Green": 3,
+    "Orange": 1
+   }
+  },
+  "3003": {
+   "id": "3003",
+   "grupo": "tijolo",
+   "titulo_ldraw": "Brick  2 x  2",
+   "arquivo": "3003.dat",
+   "bricklink": "3003",
+   "largura_x": 2,
+   "largura_z": 2,
+   "altura_placas": 3,
+   "origem_min": [
+    -20.0,
+    0.0,
+    -20.0
+   ],
+   "origem_max": [
+    20.0,
+    24.0,
+    20.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 1.18,
+   "nome_rebrickable": "Brick 2 x 2",
+   "cores": {
+    "White": 9125,
+    "Red": 7742,
+    "Yellow": 7216,
+    "Blue": 6622,
+    "Black": 6387,
+    "Light Bluish Gray": 3692,
+    "Green": 3369,
+    "Reddish Brown": 2520,
+    "Dark Bluish Gray": 2491,
+    "Tan": 2057,
+    "Orange": 1341,
+    "Lime": 1199,
+    "Dark Tan": 852,
+    "Medium Nougat": 701,
+    "Bright Pink": 563,
+    "Dark Red": 524,
+    "Dark Turquoise": 515,
+    "Dark Pink": 500,
+    "Medium Azure": 494,
+    "Medium Blue": 479,
+    "Dark Blue": 431,
+    "Sand Green": 306,
+    "Dark Orange": 248,
+    "Dark Green": 199,
+    "Bright Light Orange": 178,
+    "Dark Brown": 147,
+    "Coral": 125,
+    "Bright Light Yellow": 119,
+    "Dark Azure": 46,
+    "Light Nougat": 44,
+    "Bright Green": 32,
+    "Medium Lavender": 32,
+    "Sand Blue": 20,
+    "Magenta": 9,
+    "Pearl Gold": 8,
+    "Bright Light Blue": 1,
+    "Trans-Light Blue": 0,
+    "Trans-Clear": 0,
+    "Trans-Orange": 0,
+    "Nougat": 0
+   }
+  },
+  "3002": {
+   "id": "3002",
+   "grupo": "tijolo",
+   "titulo_ldraw": "Brick  2 x  3",
+   "arquivo": "3002.dat",
+   "bricklink": "3002",
+   "largura_x": 3,
+   "largura_z": 2,
+   "altura_placas": 3,
+   "origem_min": [
+    -30.0,
+    0.0,
+    -20.0
+   ],
+   "origem_max": [
+    30.0,
+    24.0,
+    20.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 1.77,
+   "nome_rebrickable": "Brick 2 x 3",
+   "cores": {
+    "White": 3226,
+    "Red": 2788,
+    "Yellow": 2677,
+    "Black": 2614,
+    "Blue": 2508,
+    "Light Bluish Gray": 1704,
+    "Dark Bluish Gray": 1334,
+    "Tan": 951,
+    "Green": 902,
+    "Reddish Brown": 728,
+    "Orange": 401,
+    "Sand Green": 338,
+    "Lime": 257,
+    "Bright Pink": 113,
+    "Medium Blue": 81,
+    "Dark Red": 46,
+    "Olive Green": 34,
+    "Dark Blue": 31,
+    "Dark Orange": 20,
+    "Dark Pink": 19,
+    "Bright Light Blue": 18,
+    "Sand Blue": 14,
+    "Magenta": 11,
+    "Bright Green": 8,
+    "Dark Tan": 1,
+    "Dark Green": 1,
+    "Trans-Yellow": 1,
+    "Trans-Clear": 1,
+    "Flat Silver": 1,
+    "Bright Light Orange": 1,
+    "Dark Azure": 1,
+    "Light Nougat": 1,
+    "Nougat": 1,
+    "Trans-Red": 0,
+    "Pearl Gold": 0,
+    "Trans-Orange": 0,
+    "Medium Nougat": 0
+   }
+  },
+  "3001": {
+   "id": "3001",
+   "grupo": "tijolo",
+   "titulo_ldraw": "Brick  2 x  4",
+   "arquivo": "3001.dat",
+   "bricklink": "3001",
+   "largura_x": 4,
+   "largura_z": 2,
+   "altura_placas": 3,
+   "origem_min": [
+    -40.0,
+    0.0,
+    -20.0
+   ],
+   "origem_max": [
+    40.0,
+    24.0,
+    20.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 2.36,
+   "nome_rebrickable": "Brick 2 x 4",
+   "cores": {
+    "Red": 6666,
+    "White": 6159,
+    "Yellow": 5321,
+    "Black": 5196,
+    "Blue": 4732,
+    "Light Bluish Gray": 3422,
+    "Dark Bluish Gray": 2420,
+    "Green": 2233,
+    "Tan": 1707,
+    "Reddish Brown": 1582,
+    "Orange": 1271,
+    "Lime": 1207,
+    "Bright Pink": 865,
+    "Sand Green": 664,
+    "Dark Turquoise": 629,
+    "Dark Tan": 615,
+    "Medium Azure": 402,
+    "Medium Nougat": 378,
+    "Dark Green": 376,
+    "Medium Blue": 367,
+    "Bright Light Orange": 282,
+    "Dark Azure": 224,
+    "Medium Lavender": 184,
+    "Dark Red": 182,
+    "Dark Blue": 107,
+    "Sand Blue": 99,
+    "Coral": 96,
+    "Dark Orange": 94,
+    "Bright Light Yellow": 50,
+    "Dark Pink": 40,
+    "Bright Light Blue": 17,
+    "Dark Brown": 11,
+    "Olive Green": 10,
+    "Bright Green": 1,
+    "Light Nougat": 1,
+    "Nougat": 1,
+    "Flat Silver": 1,
+    "Pearl Gold": 1,
+    "Magenta": 0,
+    "Trans-Red": 0,
+    "Trans-Light Blue": 0,
+    "Trans-Yellow": 0,
+    "Trans-Clear": 0,
+    "Trans-Orange": 0
+   }
+  },
+  "2456": {
+   "id": "2456",
+   "grupo": "tijolo",
+   "titulo_ldraw": "Brick  2 x  6",
+   "arquivo": "2456.dat",
+   "bricklink": "2456",
+   "largura_x": 6,
+   "largura_z": 2,
+   "altura_placas": 3,
+   "origem_min": [
+    -60.0,
+    0.0,
+    -20.0
+   ],
+   "origem_max": [
+    60.0,
+    24.0,
+    20.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 3.54,
+   "nome_rebrickable": "Brick 2 x 6",
+   "cores": {
+    "Light Bluish Gray": 1293,
+    "White": 1235,
+    "Black": 1027,
+    "Dark Bluish Gray": 960,
+    "Red": 867,
+    "Yellow": 823,
+    "Blue": 710,
+    "Reddish Brown": 526,
+    "Tan": 519,
+    "Green": 205,
+    "Sand Green": 195,
+    "Medium Azure": 113,
+    "Dark Blue": 99,
+    "Dark Red": 85,
+    "Orange": 60,
+    "Lime": 45,
+    "Dark Green": 40,
+    "Medium Nougat": 37,
+    "Bright Pink": 26,
+    "Dark Turquoise": 18,
+    "Coral": 18,
+    "Dark Orange": 17,
+    "Medium Blue": 13,
+    "Dark Azure": 12,
+    "Bright Green": 11,
+    "Medium Lavender": 5,
+    "Dark Brown": 5,
+    "Dark Pink": 4,
+    "Bright Light Orange": 4,
+    "Dark Tan": 2,
+    "Trans-Orange": 1,
+    "Olive Green": 1,
+    "Bright Light Blue": 1,
+    "Nougat": 1,
+    "Bright Light Yellow": 1,
+    "Trans-Red": 0,
+    "Pearl Gold": 0,
+    "Trans-Light Blue": 0,
+    "Trans-Yellow": 0,
+    "Trans-Clear": 0,
+    "Light Nougat": 0,
+    "Sand Blue": 0
+   }
+  },
+  "3007": {
+   "id": "3007",
+   "grupo": "tijolo",
+   "titulo_ldraw": "Brick  2 x  8",
+   "arquivo": "3007.dat",
+   "bricklink": "3007",
+   "largura_x": 8,
+   "largura_z": 2,
+   "altura_placas": 3,
+   "origem_min": [
+    -80.0,
+    0.0,
+    -20.0
+   ],
+   "origem_max": [
+    80.0,
+    24.0,
+    20.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 4.72,
+   "nome_rebrickable": "Brick 2 x 8",
+   "cores": {
+    "Black": 1122,
+    "White": 947,
+    "Red": 749,
+    "Light Bluish Gray": 749,
+    "Blue": 621,
+    "Yellow": 528,
+    "Tan": 365,
+    "Dark Bluish Gray": 169,
+    "Reddish Brown": 145,
+    "Sand Green": 126,
+    "Orange": 86,
+    "Green": 82,
+    "Bright Pink": 23,
+    "Medium Lavender": 15,
+    "Dark Orange": 12,
+    "Dark Blue": 10,
+    "Dark Red": 7,
+    "Dark Pink": 2,
+    "Bright Light Yellow": 2,
+    "Dark Green": 1,
+    "Trans-Clear": 1,
+    "Medium Blue": 1,
+    "Light Nougat": 1,
+    "Nougat": 1,
+    "Sand Blue": 1,
+    "Lime": 0
+   }
+  },
+  "3006": {
+   "id": "3006",
+   "grupo": "tijolo",
+   "titulo_ldraw": "Brick  2 x 10",
+   "arquivo": "3006.dat",
+   "bricklink": "3006",
+   "largura_x": 10,
+   "largura_z": 2,
+   "altura_placas": 3,
+   "origem_min": [
+    -100.0,
+    0.0,
+    -20.0
+   ],
+   "origem_max": [
+    100.0,
+    24.0,
+    20.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 5.9,
+   "nome_rebrickable": "Brick 2 x 10",
+   "cores": {
+    "Red": 562,
+    "Black": 417,
+    "White": 390,
+    "Light Bluish Gray": 251,
+    "Blue": 217,
+    "Yellow": 200,
+    "Tan": 136,
+    "Reddish Brown": 117,
+    "Green": 7,
+    "Dark Red": 3,
+    "Dark Bluish Gray": 3,
+    "Sand Blue": 2,
+    "Orange": 1,
+    "Trans-Clear": 1,
+    "Dark Orange": 1,
+    "Bright Green": 0,
+    "Lime": 0,
+    "Sand Green": 0
+   }
+  },
+  "2357": {
+   "id": "2357",
+   "grupo": "tijolo",
+   "titulo_ldraw": "Brick  2 x  2 Corner",
+   "arquivo": "2357.dat",
+   "bricklink": "2357",
+   "largura_x": 2,
+   "largura_z": 2,
+   "altura_placas": 3,
+   "origem_min": [
+    -10.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    30.0,
+    24.0,
+    30.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.885,
+   "nome_rebrickable": "Brick 2 x 2 Corner",
+   "cores": {
+    "Dark Bluish Gray": 2946,
+    "Light Bluish Gray": 2681,
+    "White": 2623,
+    "Tan": 2213,
+    "Black": 2160,
+    "Reddish Brown": 1150,
+    "Red": 874,
+    "Yellow": 666,
+    "Sand Green": 527,
+    "Dark Red": 403,
+    "Blue": 382,
+    "Dark Tan": 381,
+    "Green": 311,
+    "Dark Blue": 233,
+    "Dark Orange": 222,
+    "Bright Light Orange": 105,
+    "Orange": 98,
+    "Olive Green": 69,
+    "Medium Blue": 33,
+    "Dark Brown": 28,
+    "Magenta": 27,
+    "Medium Azure": 26,
+    "Lime": 18,
+    "Sand Blue": 12,
+    "Medium Lavender": 9,
+    "Dark Pink": 3,
+    "Nougat": 1,
+    "Bright Green": 0,
+    "Dark Green": 0,
+    "Trans-Light Blue": 0,
+    "Trans-Clear": 0,
+    "Light Nougat": 0
+   }
+  },
+  "3062b": {
+   "id": "3062b",
+   "grupo": "tijolo",
+   "titulo_ldraw": "Brick  1 x  1 Round with Hollow Stud",
+   "arquivo": "3062b.dat",
+   "bricklink": "3062",
+   "largura_x": 1,
+   "largura_z": 1,
+   "altura_placas": 3,
+   "origem_min": [
+    -10.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    10.0,
+    24.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.295,
+   "nome_rebrickable": "Brick Round 1 x 1 Open Stud",
+   "cores": {
+    "White": 4107,
+    "Reddish Brown": 4099,
+    "Black": 4066,
+    "Light Bluish Gray": 3506,
+    "Dark Bluish Gray": 2489,
+    "Tan": 2336,
+    "Red": 2035,
+    "Yellow": 1308,
+    "Trans-Light Blue": 1034,
+    "Trans-Yellow": 977,
+    "Dark Red": 904,
+    "Lime": 895,
+    "Trans-Red": 821,
+    "Green": 793,
+    "Trans-Clear": 792,
+    "Blue": 781,
+    "Dark Brown": 769,
+    "Pearl Gold": 581,
+    "Dark Orange": 496,
+    "Dark Blue": 374,
+    "Medium Nougat": 360,
+    "Medium Azure": 302,
+    "Magenta": 215,
+    "Dark Turquoise": 207,
+    "Orange": 181,
+    "Dark Azure": 115,
+    "Dark Green": 106,
+    "Bright Green": 83,
+    "Sand Green": 75,
+    "Light Nougat": 70,
+    "Bright Light Blue": 48,
+    "Medium Blue": 24,
+    "Sand Blue": 12,
+    "Dark Pink": 10,
+    "Bright Pink": 10
+   }
+  },
+  "3941": {
+   "id": "3941",
+   "grupo": "tijolo",
+   "titulo_ldraw": "Brick  2 x  2 Round without Reinforcement",
+   "arquivo": "3941.dat",
+   "bricklink": "3941",
+   "largura_x": 2,
+   "largura_z": 2,
+   "altura_placas": 3,
+   "origem_min": [
+    -20.001,
+    0.0,
+    -20.001
+   ],
+   "origem_max": [
+    20.001,
+    24.0,
+    20.001
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 1.18,
+   "nome_rebrickable": "Brick Round 2 x 2 with Axle Hole",
+   "cores": {
+    "White": 3210,
+    "Reddish Brown": 2203,
+    "Black": 2071,
+    "Light Bluish Gray": 1612,
+    "Dark Bluish Gray": 1263,
+    "Red": 1100,
+    "Tan": 1077,
+    "Yellow": 993,
+    "Trans-Light Blue": 497,
+    "Trans-Yellow": 494,
+    "Blue": 430,
+    "Trans-Clear": 385,
+    "Lime": 313,
+    "Orange": 310,
+    "Dark Blue": 275,
+    "Green": 265,
+    "Trans-Orange": 141,
+    "Medium Azure": 138,
+    "Medium Nougat": 99,
+    "Dark Azure": 75,
+    "Dark Turquoise": 63,
+    "Bright Light Yellow": 60,
+    "Bright Green": 59,
+    "Sand Green": 53,
+    "Trans-Red": 44,
+    "Light Nougat": 26,
+    "Dark Pink": 21,
+    "Bright Light Blue": 20,
+    "Bright Pink": 18,
+    "Sand Blue": 16,
+    "Dark Tan": 15,
+    "Dark Red": 15,
+    "Dark Green": 4,
+    "Magenta": 2,
+    "Medium Blue": 1,
+    "Medium Lavender": 0,
+    "Dark Brown": 0
+   }
+  },
+  "3024": {
+   "id": "3024",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  1 x  1",
+   "arquivo": "3024.dat",
+   "bricklink": "3024",
+   "largura_x": 1,
+   "largura_z": 1,
+   "altura_placas": 1,
+   "origem_min": [
+    -10.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    10.0,
+    8.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.165,
+   "nome_rebrickable": "Plate 1 x 1",
+   "cores": {
+    "White": 17918,
+    "Black": 14440,
+    "Light Bluish Gray": 10403,
+    "Dark Bluish Gray": 8243,
+    "Tan": 6275,
+    "Reddish Brown": 5197,
+    "Red": 4891,
+    "Yellow": 4119,
+    "Dark Tan": 3580,
+    "Trans-Clear": 3440,
+    "Dark Red": 2582,
+    "Trans-Red": 2182,
+    "Dark Blue": 2151,
+    "Blue": 2065,
+    "Trans-Yellow": 1751,
+    "Pearl Gold": 1534,
+    "Green": 1515,
+    "Orange": 1335,
+    "Medium Nougat": 1277,
+    "Trans-Orange": 1145,
+    "Trans-Light Blue": 1068,
+    "Dark Brown": 1002,
+    "Dark Orange": 912,
+    "Bright Light Orange": 892,
+    "Dark Green": 875,
+    "Sand Green": 792,
+    "Dark Turquoise": 768,
+    "Lime": 754,
+    "Medium Blue": 588,
+    "Dark Azure": 572,
+    "Olive Green": 512,
+    "Bright Light Yellow": 506,
+    "Medium Azure": 456,
+    "Bright Light Blue": 372,
+    "Medium Lavender": 301,
+    "Bright Pink": 297,
+    "Sand Blue": 274,
+    "Dark Pink": 248,
+    "Magenta": 240,
+    "Light Nougat": 227,
+    "Bright Green": 184,
+    "Coral": 163,
+    "Nougat": 66,
+    "Flat Silver": 1
+   }
+  },
+  "3023": {
+   "id": "3023",
+   "grupo": "placa",
+   "titulo_ldraw": "~Moved to 3023b",
+   "arquivo": "3023.dat",
+   "bricklink": "3023",
+   "largura_x": 2,
+   "largura_z": 1,
+   "altura_placas": 1,
+   "origem_min": [
+    -20.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    20.0,
+    8.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.33,
+   "nome_rebrickable": "Plate 1 x 2",
+   "cores": {
+    "Black": 21750,
+    "White": 18097,
+    "Light Bluish Gray": 15450,
+    "Dark Bluish Gray": 11866,
+    "Tan": 11270,
+    "Red": 10643,
+    "Yellow": 7781,
+    "Reddish Brown": 7437,
+    "Dark Tan": 6488,
+    "Blue": 6119,
+    "Dark Red": 4024,
+    "Green": 3810,
+    "Trans-Clear": 3252,
+    "Orange": 3096,
+    "Dark Blue": 3043,
+    "Trans-Light Blue": 2833,
+    "Lime": 2186,
+    "Trans-Red": 1907,
+    "Medium Nougat": 1833,
+    "Dark Turquoise": 1698,
+    "Medium Azure": 1640,
+    "Dark Brown": 1638,
+    "Dark Orange": 1630,
+    "Sand Green": 1518,
+    "Dark Green": 1490,
+    "Bright Light Orange": 1394,
+    "Dark Azure": 1243,
+    "Trans-Yellow": 1189,
+    "Olive Green": 1188,
+    "Pearl Gold": 1180,
+    "Trans-Orange": 1146,
+    "Medium Blue": 914,
+    "Medium Lavender": 754,
+    "Bright Pink": 750,
+    "Bright Light Yellow": 733,
+    "Dark Pink": 699,
+    "Bright Light Blue": 672,
+    "Bright Green": 588,
+    "Sand Blue": 571,
+    "Magenta": 555,
+    "Light Nougat": 402,
+    "Coral": 380,
+    "Nougat": 146,
+    "Flat Silver": 1
+   }
+  },
+  "3623": {
+   "id": "3623",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  1 x  3",
+   "arquivo": "3623.dat",
+   "bricklink": "3623",
+   "largura_x": 3,
+   "largura_z": 1,
+   "altura_placas": 1,
+   "origem_min": [
+    -30.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    30.0,
+    8.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.495,
+   "nome_rebrickable": "Plate 1 x 3",
+   "cores": {
+    "Black": 7160,
+    "White": 5283,
+    "Light Bluish Gray": 5162,
+    "Dark Bluish Gray": 4000,
+    "Tan": 3214,
+    "Red": 2852,
+    "Reddish Brown": 2677,
+    "Yellow": 1689,
+    "Blue": 1214,
+    "Green": 1201,
+    "Dark Tan": 1080,
+    "Dark Blue": 886,
+    "Dark Red": 658,
+    "Sand Green": 447,
+    "Medium Azure": 410,
+    "Dark Orange": 387,
+    "Dark Green": 379,
+    "Bright Light Orange": 352,
+    "Lime": 337,
+    "Orange": 280,
+    "Sand Blue": 267,
+    "Dark Azure": 256,
+    "Magenta": 192,
+    "Olive Green": 184,
+    "Bright Light Yellow": 124,
+    "Bright Green": 118,
+    "Bright Light Blue": 117,
+    "Medium Blue": 96,
+    "Medium Nougat": 81,
+    "Light Nougat": 79,
+    "Dark Brown": 70,
+    "Dark Pink": 56,
+    "Bright Pink": 46,
+    "Dark Turquoise": 38,
+    "Medium Lavender": 27,
+    "Trans-Clear": 0,
+    "Nougat": 0
+   }
+  },
+  "3710": {
+   "id": "3710",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  1 x  4",
+   "arquivo": "3710.dat",
+   "bricklink": "3710",
+   "largura_x": 4,
+   "largura_z": 1,
+   "altura_placas": 1,
+   "origem_min": [
+    -40.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    40.0,
+    8.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.66,
+   "nome_rebrickable": "Plate 1 x 4",
+   "cores": {
+    "Black": 11532,
+    "White": 9424,
+    "Light Bluish Gray": 7770,
+    "Dark Bluish Gray": 6690,
+    "Red": 4997,
+    "Tan": 4494,
+    "Reddish Brown": 4453,
+    "Blue": 3572,
+    "Yellow": 3386,
+    "Dark Tan": 2198,
+    "Dark Blue": 1753,
+    "Green": 1626,
+    "Dark Red": 1419,
+    "Orange": 1339,
+    "Lime": 1147,
+    "Medium Nougat": 892,
+    "Medium Azure": 799,
+    "Dark Orange": 782,
+    "Dark Azure": 771,
+    "Bright Light Orange": 725,
+    "Dark Green": 706,
+    "Sand Green": 640,
+    "Dark Brown": 633,
+    "Medium Blue": 510,
+    "Medium Lavender": 430,
+    "Dark Turquoise": 381,
+    "Bright Light Yellow": 344,
+    "Bright Pink": 329,
+    "Sand Blue": 297,
+    "Magenta": 293,
+    "Bright Light Blue": 241,
+    "Dark Pink": 225,
+    "Bright Green": 204,
+    "Coral": 169,
+    "Olive Green": 134,
+    "Light Nougat": 98,
+    "Trans-Clear": 27,
+    "Nougat": 9,
+    "Trans-Red": 0,
+    "Pearl Gold": 0,
+    "Trans-Light Blue": 0,
+    "Trans-Yellow": 0,
+    "Flat Silver": 0,
+    "Trans-Orange": 0
+   }
+  },
+  "3666": {
+   "id": "3666",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  1 x  6",
+   "arquivo": "3666.dat",
+   "bricklink": "3666",
+   "largura_x": 6,
+   "largura_z": 1,
+   "altura_placas": 1,
+   "origem_min": [
+    -60.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    60.0,
+    8.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.99,
+   "nome_rebrickable": "Plate 1 x 6",
+   "cores": {
+    "Black": 7446,
+    "White": 5400,
+    "Light Bluish Gray": 5179,
+    "Dark Bluish Gray": 4381,
+    "Red": 2783,
+    "Tan": 2650,
+    "Reddish Brown": 2346,
+    "Yellow": 1777,
+    "Blue": 1523,
+    "Dark Tan": 1409,
+    "Dark Red": 957,
+    "Dark Blue": 855,
+    "Green": 756,
+    "Dark Green": 630,
+    "Orange": 592,
+    "Medium Azure": 547,
+    "Lime": 443,
+    "Bright Light Orange": 432,
+    "Medium Nougat": 347,
+    "Medium Blue": 343,
+    "Dark Orange": 341,
+    "Sand Green": 255,
+    "Magenta": 246,
+    "Dark Brown": 235,
+    "Medium Lavender": 161,
+    "Dark Azure": 149,
+    "Bright Light Blue": 145,
+    "Dark Turquoise": 144,
+    "Bright Light Yellow": 143,
+    "Dark Pink": 129,
+    "Bright Pink": 109,
+    "Olive Green": 96,
+    "Pearl Gold": 90,
+    "Coral": 48,
+    "Sand Blue": 5,
+    "Bright Green": 0,
+    "Trans-Red": 0,
+    "Trans-Light Blue": 0,
+    "Trans-Yellow": 0,
+    "Trans-Clear": 0,
+    "Trans-Orange": 0
+   }
+  },
+  "3460": {
+   "id": "3460",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  1 x  8",
+   "arquivo": "3460.dat",
+   "bricklink": "3460",
+   "largura_x": 8,
+   "largura_z": 1,
+   "altura_placas": 1,
+   "origem_min": [
+    -80.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    80.0,
+    8.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 1.32,
+   "nome_rebrickable": "Plate 1 x 8",
+   "cores": {
+    "Black": 4580,
+    "White": 3334,
+    "Light Bluish Gray": 3123,
+    "Dark Bluish Gray": 2504,
+    "Tan": 1623,
+    "Red": 1507,
+    "Reddish Brown": 1246,
+    "Yellow": 1000,
+    "Blue": 925,
+    "Dark Tan": 466,
+    "Dark Brown": 450,
+    "Green": 398,
+    "Dark Blue": 301,
+    "Dark Red": 235,
+    "Medium Nougat": 186,
+    "Medium Azure": 170,
+    "Bright Light Orange": 156,
+    "Dark Turquoise": 147,
+    "Orange": 143,
+    "Dark Azure": 139,
+    "Bright Light Yellow": 91,
+    "Lime": 89,
+    "Magenta": 85,
+    "Bright Light Blue": 83,
+    "Medium Lavender": 76,
+    "Olive Green": 56,
+    "Sand Green": 40,
+    "Coral": 32,
+    "Bright Pink": 29,
+    "Dark Pink": 26,
+    "Dark Orange": 6,
+    "Dark Green": 2,
+    "Bright Green": 0,
+    "Trans-Red": 0,
+    "Trans-Clear": 0,
+    "Medium Blue": 0
+   }
+  },
+  "4477": {
+   "id": "4477",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  1 x 10",
+   "arquivo": "4477.dat",
+   "bricklink": "4477",
+   "largura_x": 10,
+   "largura_z": 1,
+   "altura_placas": 1,
+   "origem_min": [
+    -100.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    100.0,
+    8.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 1.65,
+   "nome_rebrickable": "Plate 1 x 10",
+   "cores": {
+    "Black": 2724,
+    "White": 1881,
+    "Light Bluish Gray": 1725,
+    "Dark Bluish Gray": 1512,
+    "Tan": 1178,
+    "Red": 811,
+    "Reddish Brown": 792,
+    "Blue": 523,
+    "Yellow": 390,
+    "Dark Blue": 181,
+    "Dark Tan": 168,
+    "Dark Red": 119,
+    "Green": 92,
+    "Sand Green": 86,
+    "Dark Azure": 78,
+    "Medium Azure": 60,
+    "Dark Brown": 58,
+    "Orange": 34,
+    "Dark Turquoise": 31,
+    "Lime": 31,
+    "Magenta": 17,
+    "Dark Pink": 14,
+    "Bright Green": 13,
+    "Dark Green": 4,
+    "Nougat": 2,
+    "Dark Orange": 0,
+    "Sand Blue": 0
+   }
+  },
+  "3022": {
+   "id": "3022",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  2 x  2",
+   "arquivo": "3022.dat",
+   "bricklink": "3022",
+   "largura_x": 2,
+   "largura_z": 2,
+   "altura_placas": 1,
+   "origem_min": [
+    -20.0,
+    0.0,
+    -20.0
+   ],
+   "origem_max": [
+    20.0,
+    8.0,
+    20.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.66,
+   "nome_rebrickable": "Plate 2 x 2",
+   "cores": {
+    "Black": 8932,
+    "White": 6292,
+    "Light Bluish Gray": 6066,
+    "Dark Bluish Gray": 5990,
+    "Red": 4774,
+    "Tan": 3328,
+    "Yellow": 2945,
+    "Blue": 2891,
+    "Reddish Brown": 2889,
+    "Green": 1851,
+    "Dark Tan": 1296,
+    "Orange": 1097,
+    "Lime": 978,
+    "Pearl Gold": 789,
+    "Dark Blue": 764,
+    "Medium Nougat": 734,
+    "Dark Red": 714,
+    "Medium Azure": 683,
+    "Bright Light Orange": 636,
+    "Dark Orange": 549,
+    "Sand Green": 493,
+    "Bright Pink": 390,
+    "Dark Turquoise": 369,
+    "Magenta": 284,
+    "Sand Blue": 261,
+    "Dark Azure": 244,
+    "Olive Green": 208,
+    "Bright Green": 169,
+    "Trans-Clear": 156,
+    "Bright Light Yellow": 118,
+    "Dark Brown": 114,
+    "Medium Blue": 113,
+    "Medium Lavender": 86,
+    "Bright Light Blue": 79,
+    "Dark Pink": 45,
+    "Light Nougat": 1,
+    "Nougat": 1,
+    "Dark Green": 0,
+    "Trans-Red": 0,
+    "Trans-Light Blue": 0,
+    "Trans-Yellow": 0,
+    "Trans-Orange": 0
+   }
+  },
+  "3021": {
+   "id": "3021",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  2 x  3",
+   "arquivo": "3021.dat",
+   "bricklink": "3021",
+   "largura_x": 3,
+   "largura_z": 2,
+   "altura_placas": 1,
+   "origem_min": [
+    -30.0,
+    0.0,
+    -20.0
+   ],
+   "origem_max": [
+    30.0,
+    8.0,
+    20.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.99,
+   "nome_rebrickable": "Plate 2 x 3",
+   "cores": {
+    "Black": 7465,
+    "Light Bluish Gray": 5951,
+    "Dark Bluish Gray": 5092,
+    "White": 4939,
+    "Red": 3383,
+    "Tan": 3287,
+    "Reddish Brown": 2377,
+    "Yellow": 2212,
+    "Blue": 1922,
+    "Dark Tan": 1503,
+    "Green": 1419,
+    "Orange": 932,
+    "Dark Blue": 711,
+    "Dark Green": 522,
+    "Medium Azure": 509,
+    "Bright Light Orange": 382,
+    "Dark Turquoise": 343,
+    "Dark Red": 339,
+    "Lime": 318,
+    "Medium Nougat": 290,
+    "Dark Azure": 262,
+    "Sand Green": 250,
+    "Dark Orange": 201,
+    "Bright Pink": 179,
+    "Dark Pink": 138,
+    "Bright Light Blue": 100,
+    "Medium Lavender": 91,
+    "Trans-Clear": 89,
+    "Light Nougat": 76,
+    "Sand Blue": 65,
+    "Medium Blue": 34,
+    "Bright Green": 13,
+    "Magenta": 13,
+    "Bright Light Yellow": 9,
+    "Dark Brown": 2,
+    "Flat Silver": 1,
+    "Trans-Orange": 1,
+    "Olive Green": 1,
+    "Nougat": 1,
+    "Trans-Red": 0,
+    "Pearl Gold": 0,
+    "Trans-Light Blue": 0,
+    "Trans-Yellow": 0
+   }
+  },
+  "3020": {
+   "id": "3020",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  2 x  4",
+   "arquivo": "3020.dat",
+   "bricklink": "3020",
+   "largura_x": 4,
+   "largura_z": 2,
+   "altura_placas": 1,
+   "origem_min": [
+    -40.0,
+    0.0,
+    -20.0
+   ],
+   "origem_max": [
+    40.0,
+    8.0,
+    20.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 1.32,
+   "nome_rebrickable": "Plate 2 x 4",
+   "cores": {
+    "Black": 9520,
+    "Light Bluish Gray": 6619,
+    "White": 5980,
+    "Dark Bluish Gray": 5830,
+    "Red": 4493,
+    "Reddish Brown": 3599,
+    "Tan": 3201,
+    "Yellow": 2923,
+    "Blue": 2913,
+    "Green": 1829,
+    "Dark Tan": 1680,
+    "Dark Blue": 1397,
+    "Orange": 1253,
+    "Dark Red": 869,
+    "Medium Azure": 869,
+    "Lime": 862,
+    "Dark Green": 772,
+    "Medium Nougat": 564,
+    "Dark Orange": 525,
+    "Bright Light Orange": 407,
+    "Medium Lavender": 333,
+    "Dark Brown": 331,
+    "Bright Green": 303,
+    "Sand Green": 296,
+    "Sand Blue": 277,
+    "Magenta": 272,
+    "Dark Azure": 248,
+    "Dark Turquoise": 243,
+    "Olive Green": 241,
+    "Dark Pink": 210,
+    "Bright Light Yellow": 209,
+    "Bright Light Blue": 185,
+    "Bright Pink": 146,
+    "Coral": 138,
+    "Nougat": 129,
+    "Medium Blue": 123,
+    "Trans-Clear": 96,
+    "Light Nougat": 65,
+    "Trans-Light Blue": 37,
+    "Trans-Orange": 23,
+    "Trans-Red": 10,
+    "Flat Silver": 1,
+    "Pearl Gold": 0,
+    "Trans-Yellow": 0
+   }
+  },
+  "3795": {
+   "id": "3795",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  2 x  6",
+   "arquivo": "3795.dat",
+   "bricklink": "3795",
+   "largura_x": 6,
+   "largura_z": 2,
+   "altura_placas": 1,
+   "origem_min": [
+    -60.0,
+    0.0,
+    -20.0
+   ],
+   "origem_max": [
+    60.0,
+    8.0,
+    20.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 1.98,
+   "nome_rebrickable": "Plate 2 x 6",
+   "cores": {
+    "Black": 5028,
+    "Light Bluish Gray": 3870,
+    "Dark Bluish Gray": 3731,
+    "White": 3234,
+    "Red": 1814,
+    "Reddish Brown": 1752,
+    "Tan": 1561,
+    "Yellow": 1550,
+    "Blue": 1175,
+    "Dark Tan": 1054,
+    "Green": 844,
+    "Orange": 532,
+    "Dark Brown": 443,
+    "Lime": 348,
+    "Dark Blue": 309,
+    "Dark Red": 306,
+    "Medium Azure": 287,
+    "Bright Light Orange": 267,
+    "Medium Nougat": 235,
+    "Dark Azure": 194,
+    "Sand Green": 193,
+    "Dark Orange": 178,
+    "Magenta": 158,
+    "Medium Lavender": 138,
+    "Bright Light Blue": 130,
+    "Bright Pink": 126,
+    "Dark Turquoise": 122,
+    "Bright Light Yellow": 94,
+    "Dark Green": 88,
+    "Dark Pink": 70,
+    "Bright Green": 63,
+    "Medium Blue": 49,
+    "Sand Blue": 24,
+    "Trans-Red": 1,
+    "Pearl Gold": 0,
+    "Trans-Light Blue": 0,
+    "Trans-Yellow": 0,
+    "Trans-Orange": 0
+   }
+  },
+  "3034": {
+   "id": "3034",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  2 x  8",
+   "arquivo": "3034.dat",
+   "bricklink": "3034",
+   "largura_x": 8,
+   "largura_z": 2,
+   "altura_placas": 1,
+   "origem_min": [
+    -80.0,
+    0.0,
+    -20.0
+   ],
+   "origem_max": [
+    80.0,
+    8.0,
+    20.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 2.64,
+   "nome_rebrickable": "Plate 2 x 8",
+   "cores": {
+    "Black": 3543,
+    "White": 2598,
+    "Light Bluish Gray": 2588,
+    "Dark Bluish Gray": 2267,
+    "Red": 1099,
+    "Tan": 1064,
+    "Reddish Brown": 1020,
+    "Blue": 786,
+    "Yellow": 631,
+    "Dark Tan": 607,
+    "Green": 487,
+    "Dark Blue": 230,
+    "Medium Nougat": 191,
+    "Medium Azure": 160,
+    "Bright Light Orange": 152,
+    "Dark Green": 108,
+    "Dark Turquoise": 102,
+    "Dark Red": 101,
+    "Lime": 67,
+    "Dark Azure": 67,
+    "Olive Green": 65,
+    "Magenta": 48,
+    "Medium Lavender": 48,
+    "Bright Pink": 45,
+    "Bright Green": 33,
+    "Orange": 23,
+    "Dark Pink": 12,
+    "Medium Blue": 7,
+    "Sand Green": 7,
+    "Bright Light Yellow": 4,
+    "Dark Orange": 2,
+    "Trans-Red": 1,
+    "Trans-Clear": 0,
+    "Bright Light Blue": 0
+   }
+  },
+  "3832": {
+   "id": "3832",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  2 x 10",
+   "arquivo": "3832.dat",
+   "bricklink": "3832",
+   "largura_x": 10,
+   "largura_z": 2,
+   "altura_placas": 1,
+   "origem_min": [
+    -100.0,
+    0.0,
+    -20.0
+   ],
+   "origem_max": [
+    100.0,
+    8.0,
+    20.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 3.3,
+   "nome_rebrickable": "Plate 2 x 10",
+   "cores": {
+    "Black": 1903,
+    "Light Bluish Gray": 1301,
+    "Dark Bluish Gray": 1219,
+    "White": 965,
+    "Reddish Brown": 708,
+    "Tan": 537,
+    "Red": 503,
+    "Blue": 382,
+    "Yellow": 265,
+    "Green": 235,
+    "Dark Tan": 56,
+    "Dark Orange": 50,
+    "Orange": 38,
+    "Dark Turquoise": 29,
+    "Lime": 23,
+    "Bright Green": 11,
+    "Dark Red": 10,
+    "Bright Light Orange": 5,
+    "Coral": 4,
+    "Medium Nougat": 4,
+    "Medium Blue": 2,
+    "Bright Pink": 1,
+    "Magenta": 0,
+    "Dark Green": 0,
+    "Sand Green": 0
+   }
+  },
+  "2420": {
+   "id": "2420",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  2 x  2 Corner",
+   "arquivo": "2420.dat",
+   "bricklink": "2420",
+   "largura_x": 2,
+   "largura_z": 2,
+   "altura_placas": 1,
+   "origem_min": [
+    -10.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    30.0,
+    8.0,
+    30.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.495,
+   "nome_rebrickable": "Plate 2 x 2 Corner",
+   "cores": {
+    "Black": 5506,
+    "Dark Bluish Gray": 3935,
+    "White": 3858,
+    "Light Bluish Gray": 3598,
+    "Tan": 2313,
+    "Red": 2217,
+    "Reddish Brown": 1951,
+    "Dark Tan": 1701,
+    "Yellow": 1387,
+    "Green": 1252,
+    "Blue": 1002,
+    "Dark Blue": 605,
+    "Dark Red": 497,
+    "Medium Nougat": 460,
+    "Orange": 456,
+    "Sand Green": 355,
+    "Lime": 312,
+    "Bright Light Orange": 223,
+    "Pearl Gold": 221,
+    "Medium Azure": 172,
+    "Medium Lavender": 117,
+    "Magenta": 103,
+    "Dark Brown": 103,
+    "Dark Green": 98,
+    "Dark Orange": 71,
+    "Medium Blue": 70,
+    "Olive Green": 65,
+    "Dark Turquoise": 61,
+    "Sand Blue": 8,
+    "Dark Azure": 1
+   }
+  },
+  "3031": {
+   "id": "3031",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  4 x  4",
+   "arquivo": "3031.dat",
+   "bricklink": "3031",
+   "largura_x": 4,
+   "largura_z": 4,
+   "altura_placas": 1,
+   "origem_min": [
+    -40.0,
+    0.0,
+    -40.0
+   ],
+   "origem_max": [
+    40.0,
+    8.0,
+    40.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 2.64,
+   "nome_rebrickable": "Plate 4 x 4",
+   "cores": {
+    "Black": 1965,
+    "Dark Bluish Gray": 1383,
+    "Light Bluish Gray": 1294,
+    "White": 1092,
+    "Red": 736,
+    "Tan": 641,
+    "Reddish Brown": 577,
+    "Blue": 468,
+    "Yellow": 390,
+    "Green": 383,
+    "Lime": 198,
+    "Medium Azure": 118,
+    "Bright Green": 100,
+    "Orange": 99,
+    "Dark Red": 86,
+    "Dark Blue": 85,
+    "Bright Light Orange": 62,
+    "Medium Nougat": 45,
+    "Sand Green": 32,
+    "Magenta": 16,
+    "Bright Pink": 8,
+    "Medium Blue": 6,
+    "Sand Blue": 5,
+    "Medium Lavender": 4,
+    "Light Nougat": 2,
+    "Bright Light Yellow": 2,
+    "Dark Turquoise": 1,
+    "Dark Pink": 1,
+    "Dark Tan": 0,
+    "Dark Green": 0
+   }
+  },
+  "3032": {
+   "id": "3032",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  4 x  6",
+   "arquivo": "3032.dat",
+   "bricklink": "3032",
+   "largura_x": 6,
+   "largura_z": 4,
+   "altura_placas": 1,
+   "origem_min": [
+    -60.0,
+    0.0,
+    -40.0
+   ],
+   "origem_max": [
+    60.0,
+    8.0,
+    40.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 3.96,
+   "nome_rebrickable": "Plate 4 x 6",
+   "cores": {
+    "Black": 1884,
+    "Dark Bluish Gray": 1363,
+    "Light Bluish Gray": 1192,
+    "White": 1124,
+    "Tan": 681,
+    "Reddish Brown": 593,
+    "Red": 539,
+    "Blue": 399,
+    "Yellow": 357,
+    "Green": 337,
+    "Dark Tan": 304,
+    "Dark Blue": 177,
+    "Medium Azure": 158,
+    "Orange": 83,
+    "Dark Red": 72,
+    "Lime": 57,
+    "Dark Orange": 49,
+    "Dark Azure": 45,
+    "Dark Turquoise": 22,
+    "Sand Blue": 18,
+    "Dark Green": 12,
+    "Bright Green": 7,
+    "Medium Lavender": 6,
+    "Olive Green": 5,
+    "Sand Green": 5,
+    "Magenta": 4,
+    "Bright Light Orange": 4,
+    "Medium Blue": 4,
+    "Trans-Yellow": 3,
+    "Coral": 2,
+    "Trans-Red": 0,
+    "Trans-Light Blue": 0,
+    "Bright Light Blue": 0
+   }
+  },
+  "3035": {
+   "id": "3035",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  4 x  8",
+   "arquivo": "3035.dat",
+   "bricklink": "3035",
+   "largura_x": 8,
+   "largura_z": 4,
+   "altura_placas": 1,
+   "origem_min": [
+    -80.0,
+    0.0,
+    -40.0
+   ],
+   "origem_max": [
+    80.0,
+    8.0,
+    40.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 5.28,
+   "nome_rebrickable": "Plate 4 x 8",
+   "cores": {
+    "Black": 1217,
+    "Light Bluish Gray": 927,
+    "Dark Bluish Gray": 922,
+    "White": 779,
+    "Tan": 490,
+    "Reddish Brown": 407,
+    "Red": 389,
+    "Blue": 341,
+    "Dark Tan": 239,
+    "Green": 214,
+    "Yellow": 193,
+    "Medium Nougat": 106,
+    "Medium Azure": 79,
+    "Dark Green": 62,
+    "Dark Blue": 48,
+    "Medium Blue": 43,
+    "Dark Brown": 34,
+    "Dark Azure": 29,
+    "Bright Green": 24,
+    "Dark Red": 22,
+    "Nougat": 22,
+    "Bright Pink": 12,
+    "Bright Light Blue": 10,
+    "Bright Light Yellow": 7,
+    "Orange": 5,
+    "Lime": 2,
+    "Bright Light Orange": 2,
+    "Dark Orange": 2,
+    "Magenta": 1,
+    "Sand Blue": 1,
+    "Trans-Red": 0,
+    "Trans-Yellow": 0,
+    "Sand Green": 0
+   }
+  },
+  "3030": {
+   "id": "3030",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  4 x 10",
+   "arquivo": "3030.dat",
+   "bricklink": "3030",
+   "largura_x": 10,
+   "largura_z": 4,
+   "altura_placas": 1,
+   "origem_min": [
+    -100.0,
+    0.0,
+    -40.0
+   ],
+   "origem_max": [
+    100.0,
+    8.0,
+    40.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 6.6,
+   "nome_rebrickable": "Plate 4 x 10",
+   "cores": {
+    "Black": 865,
+    "Dark Bluish Gray": 660,
+    "Light Bluish Gray": 493,
+    "Reddish Brown": 272,
+    "White": 270,
+    "Blue": 198,
+    "Tan": 131,
+    "Dark Tan": 124,
+    "Red": 115,
+    "Yellow": 90,
+    "Green": 78,
+    "Dark Red": 74,
+    "Dark Green": 34,
+    "Medium Azure": 21,
+    "Dark Brown": 15,
+    "Orange": 12,
+    "Medium Nougat": 12,
+    "Dark Pink": 11,
+    "Bright Pink": 11,
+    "Bright Light Orange": 11,
+    "Lime": 10,
+    "Trans-Yellow": 9,
+    "Coral": 8,
+    "Bright Green": 7,
+    "Sand Blue": 5,
+    "Medium Lavender": 4,
+    "Dark Turquoise": 3,
+    "Trans-Red": 0
+   }
+  },
+  "3029": {
+   "id": "3029",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  4 x 12",
+   "arquivo": "3029.dat",
+   "bricklink": "3029",
+   "largura_x": 12,
+   "largura_z": 4,
+   "altura_placas": 1,
+   "origem_min": [
+    -120.0,
+    0.0,
+    -40.0
+   ],
+   "origem_max": [
+    120.0,
+    8.0,
+    40.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     10,
+     2
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     11,
+     1
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     10,
+     2
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     11,
+     1
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     10,
+     2
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     11,
+     1
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 7.92,
+   "nome_rebrickable": "Plate 4 x 12",
+   "cores": {
+    "Black": 616,
+    "Light Bluish Gray": 577,
+    "Dark Bluish Gray": 456,
+    "White": 331,
+    "Red": 170,
+    "Blue": 139,
+    "Dark Tan": 131,
+    "Green": 92,
+    "Yellow": 72,
+    "Reddish Brown": 71,
+    "Medium Azure": 43,
+    "Tan": 21,
+    "Dark Green": 18,
+    "Dark Azure": 16,
+    "Lime": 13,
+    "Dark Red": 13,
+    "Bright Light Yellow": 7,
+    "Dark Blue": 4,
+    "Olive Green": 2,
+    "Bright Green": 1,
+    "Sand Green": 1,
+    "Orange": 0,
+    "Medium Blue": 0,
+    "Bright Light Blue": 0
+   }
+  },
+  "3958": {
+   "id": "3958",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  6 x  6",
+   "arquivo": "3958.dat",
+   "bricklink": "3958",
+   "largura_x": 6,
+   "largura_z": 6,
+   "altura_placas": 1,
+   "origem_min": [
+    -60.0,
+    0.0,
+    -60.0
+   ],
+   "origem_max": [
+    60.0,
+    8.0,
+    60.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 5.94,
+   "nome_rebrickable": "Plate 6 x 6",
+   "cores": {
+    "Black": 840,
+    "Dark Bluish Gray": 672,
+    "Light Bluish Gray": 486,
+    "Tan": 345,
+    "White": 292,
+    "Reddish Brown": 218,
+    "Red": 175,
+    "Blue": 172,
+    "Dark Tan": 157,
+    "Green": 94,
+    "Bright Green": 87,
+    "Dark Blue": 81,
+    "Lime": 69,
+    "Medium Nougat": 51,
+    "Yellow": 40,
+    "Sand Green": 37,
+    "Orange": 36,
+    "Dark Turquoise": 33,
+    "Dark Green": 28,
+    "Dark Orange": 28,
+    "Dark Azure": 25,
+    "Bright Light Blue": 23,
+    "Dark Red": 19,
+    "Medium Azure": 16,
+    "Bright Pink": 9,
+    "Bright Light Yellow": 8,
+    "Olive Green": 7,
+    "Bright Light Orange": 5,
+    "Trans-Yellow": 4,
+    "Dark Pink": 3,
+    "Magenta": 3,
+    "Dark Brown": 3,
+    "Medium Blue": 3,
+    "Medium Lavender": 1,
+    "Trans-Red": 0
+   }
+  },
+  "3036": {
+   "id": "3036",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  6 x  8",
+   "arquivo": "3036.dat",
+   "bricklink": "3036",
+   "largura_x": 8,
+   "largura_z": 6,
+   "altura_placas": 1,
+   "origem_min": [
+    -80.0,
+    0.0,
+    -60.0
+   ],
+   "origem_max": [
+    80.0,
+    8.0,
+    60.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 7.92,
+   "nome_rebrickable": "Plate 6 x 8",
+   "cores": {
+    "Black": 822,
+    "Dark Bluish Gray": 695,
+    "Light Bluish Gray": 575,
+    "White": 423,
+    "Dark Tan": 315,
+    "Tan": 271,
+    "Reddish Brown": 242,
+    "Green": 226,
+    "Blue": 223,
+    "Red": 195,
+    "Lime": 78,
+    "Dark Blue": 56,
+    "Medium Nougat": 55,
+    "Dark Red": 49,
+    "Medium Azure": 47,
+    "Yellow": 34,
+    "Bright Green": 30,
+    "Orange": 24,
+    "Dark Turquoise": 23,
+    "Dark Azure": 21,
+    "Trans-Orange": 11,
+    "Medium Lavender": 10,
+    "Nougat": 9,
+    "Magenta": 6,
+    "Sand Green": 6,
+    "Bright Pink": 5,
+    "Trans-Light Blue": 5,
+    "Dark Green": 3,
+    "Dark Pink": 2,
+    "Coral": 2,
+    "Bright Light Orange": 2,
+    "Medium Blue": 2,
+    "Bright Light Blue": 1,
+    "Sand Blue": 1,
+    "Trans-Red": 0
+   }
+  },
+  "3033": {
+   "id": "3033",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  6 x 10",
+   "arquivo": "3033.dat",
+   "bricklink": "3033",
+   "largura_x": 10,
+   "largura_z": 6,
+   "altura_placas": 1,
+   "origem_min": [
+    -100.0,
+    0.0,
+    -60.0
+   ],
+   "origem_max": [
+    100.0,
+    8.0,
+    60.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     5
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     5
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     5
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 9.9,
+   "nome_rebrickable": "Plate 6 x 10",
+   "cores": {
+    "Dark Bluish Gray": 583,
+    "Black": 530,
+    "Light Bluish Gray": 505,
+    "White": 324,
+    "Tan": 198,
+    "Reddish Brown": 156,
+    "Dark Tan": 153,
+    "Red": 140,
+    "Yellow": 96,
+    "Blue": 87,
+    "Dark Blue": 63,
+    "Dark Green": 61,
+    "Dark Orange": 48,
+    "Medium Azure": 39,
+    "Green": 30,
+    "Lime": 25,
+    "Orange": 21,
+    "Dark Red": 16,
+    "Medium Nougat": 15,
+    "Dark Turquoise": 8,
+    "Dark Brown": 8,
+    "Sand Green": 6,
+    "Medium Blue": 5,
+    "Magenta": 3,
+    "Coral": 2,
+    "Dark Azure": 2
+   }
+  },
+  "3028": {
+   "id": "3028",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  6 x 12",
+   "arquivo": "3028.dat",
+   "bricklink": "3028",
+   "largura_x": 12,
+   "largura_z": 6,
+   "altura_placas": 1,
+   "origem_min": [
+    -120.0,
+    0.0,
+    -60.0
+   ],
+   "origem_max": [
+    120.0,
+    8.0,
+    60.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     10,
+     2
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     10,
+     4
+    ],
+    [
+     10,
+     5
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     11,
+     1
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     10,
+     2
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     10,
+     4
+    ],
+    [
+     10,
+     5
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     11,
+     1
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     10,
+     2
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     10,
+     4
+    ],
+    [
+     10,
+     5
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     11,
+     1
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 11.88,
+   "nome_rebrickable": "Plate 6 x 12",
+   "cores": {
+    "Black": 397,
+    "Light Bluish Gray": 327,
+    "Dark Bluish Gray": 324,
+    "White": 173,
+    "Dark Tan": 118,
+    "Bright Green": 108,
+    "Reddish Brown": 106,
+    "Tan": 86,
+    "Red": 79,
+    "Dark Red": 73,
+    "Green": 62,
+    "Blue": 30,
+    "Dark Green": 29,
+    "Dark Brown": 12,
+    "Medium Nougat": 12,
+    "Dark Turquoise": 8,
+    "Yellow": 6,
+    "Dark Orange": 6,
+    "Orange": 3,
+    "Bright Pink": 2,
+    "Medium Lavender": 2,
+    "Medium Blue": 2,
+    "Bright Light Blue": 2,
+    "Magenta": 1,
+    "Dark Azure": 1
+   }
+  },
+  "6141": {
+   "id": "6141",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  1 x  1 Round",
+   "arquivo": "6141.dat",
+   "bricklink": "4073",
+   "largura_x": 1,
+   "largura_z": 1,
+   "altura_placas": 1,
+   "origem_min": [
+    -10.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    10.0,
+    8.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.165,
+   "nome_rebrickable": "Plate Round 1 x 1 with Solid Stud",
+   "cores": {
+    "Black": 11276,
+    "White": 10350,
+    "Pearl Gold": 7351,
+    "Light Bluish Gray": 6982,
+    "Trans-Red": 6477,
+    "Dark Bluish Gray": 6057,
+    "Red": 5172,
+    "Tan": 5111,
+    "Reddish Brown": 5105,
+    "Trans-Yellow": 4900,
+    "Flat Silver": 4591,
+    "Trans-Clear": 4288,
+    "Trans-Light Blue": 3861,
+    "Yellow": 3699,
+    "Trans-Orange": 2585,
+    "Blue": 2560,
+    "Lime": 2069,
+    "Dark Blue": 1810,
+    "Green": 1633,
+    "Orange": 1604,
+    "Dark Red": 1278,
+    "Medium Nougat": 1240,
+    "Bright Pink": 1204,
+    "Medium Azure": 1094,
+    "Dark Brown": 1054,
+    "Dark Orange": 882,
+    "Bright Green": 604,
+    "Dark Tan": 472,
+    "Dark Turquoise": 323,
+    "Bright Light Yellow": 298,
+    "Olive Green": 281,
+    "Sand Green": 273,
+    "Nougat": 221,
+    "Bright Light Orange": 210,
+    "Sand Blue": 187,
+    "Magenta": 177,
+    "Dark Pink": 159,
+    "Medium Lavender": 100,
+    "Light Nougat": 11,
+    "Medium Blue": 0
+   }
+  },
+  "4032a": {
+   "id": "4032a",
+   "grupo": "placa",
+   "titulo_ldraw": "Plate  2 x  2 Round with Axlehole",
+   "arquivo": "4032a.dat",
+   "bricklink": "4032",
+   "largura_x": 2,
+   "largura_z": 2,
+   "altura_placas": 1,
+   "origem_min": [
+    -20.001,
+    0.0,
+    -20.001
+   ],
+   "origem_max": [
+    20.001,
+    8.0,
+    20.001
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.66,
+   "nome_rebrickable": "Plate Round 2 x 2 with Axle Hole Type 1 (+ Opening)",
+   "cores": {
+    "Black": 4092,
+    "Dark Bluish Gray": 2976,
+    "Light Bluish Gray": 2850,
+    "White": 2193,
+    "Red": 1591,
+    "Reddish Brown": 1477,
+    "Tan": 1377,
+    "Yellow": 1353,
+    "Green": 1083,
+    "Blue": 687,
+    "Medium Azure": 600,
+    "Dark Brown": 447,
+    "Medium Nougat": 377,
+    "Lime": 363,
+    "Dark Orange": 353,
+    "Orange": 302,
+    "Dark Green": 263,
+    "Dark Turquoise": 259,
+    "Bright Green": 226,
+    "Dark Pink": 171,
+    "Sand Green": 154,
+    "Dark Azure": 139,
+    "Pearl Gold": 138,
+    "Bright Light Orange": 129,
+    "Dark Tan": 91,
+    "Bright Pink": 69,
+    "Medium Blue": 65,
+    "Dark Red": 60,
+    "Olive Green": 56,
+    "Light Nougat": 46,
+    "Bright Light Blue": 31,
+    "Bright Light Yellow": 15,
+    "Sand Blue": 9,
+    "Dark Blue": 6,
+    "Medium Lavender": 2,
+    "Trans-Clear": 0
+   }
+  },
+  "3070b": {
+   "id": "3070b",
+   "grupo": "telha",
+   "titulo_ldraw": "Tile  1 x  1 with Groove",
+   "arquivo": "3070b.dat",
+   "bricklink": "3070",
+   "largura_x": 1,
+   "largura_z": 1,
+   "altura_placas": 1,
+   "origem_min": [
+    -10.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    10.0,
+    8.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ]
+   ],
+   "pinos_topo": [],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.165,
+   "nome_rebrickable": "Tile 1 x 1 with Groove",
+   "cores": {
+    "White": 6015,
+    "Light Bluish Gray": 4800,
+    "Black": 4157,
+    "Tan": 2992,
+    "Dark Bluish Gray": 2975,
+    "Red": 2426,
+    "Reddish Brown": 2135,
+    "Yellow": 1612,
+    "Dark Tan": 1464,
+    "Trans-Red": 1025,
+    "Dark Green": 1007,
+    "Blue": 885,
+    "Dark Blue": 777,
+    "Dark Red": 690,
+    "Medium Nougat": 666,
+    "Dark Turquoise": 610,
+    "Green": 601,
+    "Orange": 597,
+    "Bright Light Orange": 562,
+    "Sand Green": 527,
+    "Lime": 520,
+    "Dark Orange": 520,
+    "Bright Green": 516,
+    "Trans-Clear": 486,
+    "Bright Pink": 479,
+    "Medium Azure": 479,
+    "Coral": 448,
+    "Dark Azure": 406,
+    "Sand Blue": 367,
+    "Bright Light Yellow": 365,
+    "Trans-Light Blue": 341,
+    "Magenta": 244,
+    "Trans-Yellow": 224,
+    "Medium Blue": 181,
+    "Bright Light Blue": 161,
+    "Trans-Orange": 158,
+    "Nougat": 154,
+    "Dark Pink": 140,
+    "Medium Lavender": 136,
+    "Light Nougat": 135,
+    "Dark Brown": 83,
+    "Olive Green": 4
+   }
+  },
+  "3069b": {
+   "id": "3069b",
+   "grupo": "telha",
+   "titulo_ldraw": "Tile  1 x  2 with Groove",
+   "arquivo": "3069b.dat",
+   "bricklink": "3069",
+   "largura_x": 2,
+   "largura_z": 1,
+   "altura_placas": 1,
+   "origem_min": [
+    -20.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    20.0,
+    8.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "pinos_topo": [],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.33,
+   "nome_rebrickable": "Tile 1 x 2 with Groove",
+   "cores": {
+    "White": 8088,
+    "Black": 6681,
+    "Light Bluish Gray": 6335,
+    "Dark Bluish Gray": 5236,
+    "Trans-Light Blue": 4006,
+    "Tan": 3884,
+    "Red": 3560,
+    "Reddish Brown": 3032,
+    "Yellow": 2339,
+    "Dark Tan": 2270,
+    "Blue": 1697,
+    "Medium Nougat": 1399,
+    "Dark Blue": 1326,
+    "Dark Red": 1227,
+    "Pearl Gold": 1167,
+    "Green": 1138,
+    "Sand Green": 1026,
+    "Lime": 879,
+    "Orange": 833,
+    "Dark Orange": 831,
+    "Trans-Red": 804,
+    "Medium Azure": 804,
+    "Bright Light Orange": 723,
+    "Medium Blue": 705,
+    "Trans-Clear": 666,
+    "Dark Brown": 657,
+    "Dark Turquoise": 631,
+    "Trans-Orange": 472,
+    "Magenta": 465,
+    "Sand Blue": 458,
+    "Dark Azure": 422,
+    "Bright Green": 385,
+    "Bright Light Yellow": 382,
+    "Trans-Yellow": 377,
+    "Bright Pink": 346,
+    "Dark Green": 287,
+    "Medium Lavender": 277,
+    "Bright Light Blue": 266,
+    "Light Nougat": 265,
+    "Dark Pink": 262,
+    "Coral": 209,
+    "Olive Green": 125,
+    "Nougat": 17
+   }
+  },
+  "63864": {
+   "id": "63864",
+   "grupo": "telha",
+   "titulo_ldraw": "Tile  1 x  3",
+   "arquivo": "63864.dat",
+   "bricklink": "63864",
+   "largura_x": 3,
+   "largura_z": 1,
+   "altura_placas": 1,
+   "origem_min": [
+    -30.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    30.0,
+    8.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "pinos_topo": [],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.495,
+   "nome_rebrickable": "Tile 1 x 3",
+   "cores": {
+    "Light Bluish Gray": 2681,
+    "White": 2239,
+    "Black": 2190,
+    "Dark Bluish Gray": 1623,
+    "Reddish Brown": 1159,
+    "Tan": 971,
+    "Red": 828,
+    "Dark Tan": 774,
+    "Yellow": 524,
+    "Dark Blue": 366,
+    "Dark Red": 365,
+    "Dark Green": 364,
+    "Dark Brown": 358,
+    "Blue": 314,
+    "Sand Green": 289,
+    "Green": 264,
+    "Orange": 186,
+    "Medium Azure": 183,
+    "Medium Nougat": 165,
+    "Lime": 160,
+    "Dark Orange": 153,
+    "Bright Light Orange": 148,
+    "Olive Green": 134,
+    "Sand Blue": 118,
+    "Bright Light Blue": 90,
+    "Dark Azure": 73,
+    "Dark Turquoise": 66,
+    "Bright Green": 66,
+    "Nougat": 56,
+    "Bright Light Yellow": 51,
+    "Magenta": 37,
+    "Bright Pink": 31,
+    "Light Nougat": 23,
+    "Dark Pink": 11,
+    "Medium Lavender": 8,
+    "Medium Blue": 5
+   }
+  },
+  "2431": {
+   "id": "2431",
+   "grupo": "telha",
+   "titulo_ldraw": "Tile  1 x  4 with Groove",
+   "arquivo": "2431.dat",
+   "bricklink": "2431",
+   "largura_x": 4,
+   "largura_z": 1,
+   "altura_placas": 1,
+   "origem_min": [
+    -40.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    40.0,
+    8.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "pinos_topo": [],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.66,
+   "nome_rebrickable": "Tile 1 x 4 with Groove",
+   "cores": {
+    "Black": 4879,
+    "Light Bluish Gray": 4272,
+    "White": 4178,
+    "Dark Bluish Gray": 2901,
+    "Reddish Brown": 2392,
+    "Red": 1849,
+    "Tan": 1702,
+    "Trans-Light Blue": 1259,
+    "Yellow": 1211,
+    "Blue": 1025,
+    "Medium Nougat": 900,
+    "Dark Brown": 860,
+    "Dark Tan": 815,
+    "Dark Red": 749,
+    "Dark Blue": 625,
+    "Lime": 601,
+    "Dark Green": 569,
+    "Green": 505,
+    "Sand Green": 469,
+    "Orange": 428,
+    "Medium Azure": 395,
+    "Dark Orange": 305,
+    "Bright Light Orange": 301,
+    "Dark Turquoise": 279,
+    "Bright Pink": 224,
+    "Dark Azure": 214,
+    "Bright Green": 202,
+    "Magenta": 176,
+    "Dark Pink": 142,
+    "Medium Blue": 141,
+    "Bright Light Blue": 112,
+    "Bright Light Yellow": 88,
+    "Trans-Clear": 84,
+    "Coral": 78,
+    "Trans-Orange": 74,
+    "Light Nougat": 63,
+    "Trans-Red": 28,
+    "Medium Lavender": 27,
+    "Pearl Gold": 15,
+    "Nougat": 6,
+    "Olive Green": 2,
+    "Sand Blue": 1
+   }
+  },
+  "6636": {
+   "id": "6636",
+   "grupo": "telha",
+   "titulo_ldraw": "Tile  1 x  6",
+   "arquivo": "6636.dat",
+   "bricklink": "6636",
+   "largura_x": 6,
+   "largura_z": 1,
+   "altura_placas": 1,
+   "origem_min": [
+    -60.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    60.0,
+    8.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "pinos_topo": [],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.99,
+   "nome_rebrickable": "Tile 1 x 6 with Groove",
+   "cores": {
+    "Light Bluish Gray": 4381,
+    "Black": 3420,
+    "White": 3258,
+    "Dark Bluish Gray": 2016,
+    "Reddish Brown": 1879,
+    "Tan": 1584,
+    "Red": 1258,
+    "Dark Tan": 1210,
+    "Yellow": 782,
+    "Dark Blue": 656,
+    "Blue": 562,
+    "Medium Nougat": 464,
+    "Dark Red": 309,
+    "Bright Light Orange": 268,
+    "Dark Green": 230,
+    "Sand Blue": 206,
+    "Orange": 198,
+    "Dark Brown": 167,
+    "Dark Azure": 161,
+    "Medium Azure": 158,
+    "Magenta": 148,
+    "Dark Orange": 132,
+    "Dark Turquoise": 124,
+    "Coral": 121,
+    "Lime": 121,
+    "Dark Pink": 92,
+    "Medium Lavender": 82,
+    "Olive Green": 76,
+    "Green": 60,
+    "Bright Pink": 53,
+    "Bright Green": 35,
+    "Light Nougat": 34,
+    "Sand Green": 14,
+    "Nougat": 2,
+    "Bright Light Yellow": 1,
+    "Trans-Light Blue": 0,
+    "Medium Blue": 0
+   }
+  },
+  "4162": {
+   "id": "4162",
+   "grupo": "telha",
+   "titulo_ldraw": "Tile  1 x  8",
+   "arquivo": "4162.dat",
+   "bricklink": "4162",
+   "largura_x": 8,
+   "largura_z": 1,
+   "altura_placas": 1,
+   "origem_min": [
+    -80.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    80.0,
+    8.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "pinos_topo": [],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 1.32,
+   "nome_rebrickable": "Tile 1 x 8 with Groove",
+   "cores": {
+    "Black": 3886,
+    "Light Bluish Gray": 2704,
+    "White": 2081,
+    "Dark Bluish Gray": 1820,
+    "Reddish Brown": 1126,
+    "Red": 780,
+    "Tan": 698,
+    "Yellow": 637,
+    "Blue": 490,
+    "Dark Blue": 340,
+    "Dark Red": 293,
+    "Green": 140,
+    "Dark Tan": 120,
+    "Medium Azure": 104,
+    "Dark Orange": 70,
+    "Dark Azure": 60,
+    "Medium Blue": 45,
+    "Dark Brown": 37,
+    "Lime": 30,
+    "Bright Light Blue": 29,
+    "Medium Lavender": 27,
+    "Bright Light Orange": 26,
+    "Olive Green": 26,
+    "Bright Light Yellow": 20,
+    "Orange": 19,
+    "Light Nougat": 13,
+    "Magenta": 11,
+    "Dark Turquoise": 6,
+    "Bright Pink": 5,
+    "Sand Blue": 4,
+    "Trans-Light Blue": 0
+   }
+  },
+  "3068b": {
+   "id": "3068b",
+   "grupo": "telha",
+   "titulo_ldraw": "Tile  2 x  2 with Groove",
+   "arquivo": "3068b.dat",
+   "bricklink": "3068",
+   "largura_x": 2,
+   "largura_z": 2,
+   "altura_placas": 1,
+   "origem_min": [
+    -20.0,
+    0.0,
+    -20.0
+   ],
+   "origem_max": [
+    20.0,
+    8.0,
+    20.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "pinos_topo": [],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.66,
+   "nome_rebrickable": "Tile 2 x 2 with Groove",
+   "cores": {
+    "Black": 4591,
+    "Dark Bluish Gray": 3943,
+    "White": 3847,
+    "Light Bluish Gray": 3807,
+    "Red": 1706,
+    "Tan": 1557,
+    "Dark Tan": 1486,
+    "Yellow": 1166,
+    "Green": 1133,
+    "Reddish Brown": 970,
+    "Blue": 906,
+    "Dark Blue": 786,
+    "Dark Red": 692,
+    "Medium Azure": 510,
+    "Medium Blue": 443,
+    "Medium Nougat": 428,
+    "Dark Orange": 385,
+    "Orange": 344,
+    "Dark Green": 339,
+    "Lime": 277,
+    "Bright Light Blue": 266,
+    "Bright Light Orange": 239,
+    "Bright Pink": 236,
+    "Bright Green": 200,
+    "Sand Green": 193,
+    "Dark Brown": 188,
+    "Dark Pink": 186,
+    "Dark Azure": 182,
+    "Dark Turquoise": 177,
+    "Bright Light Yellow": 171,
+    "Medium Lavender": 146,
+    "Sand Blue": 127,
+    "Light Nougat": 59,
+    "Pearl Gold": 57,
+    "Magenta": 50,
+    "Coral": 7,
+    "Trans-Clear": 1,
+    "Trans-Light Blue": 0
+   }
+  },
+  "26603": {
+   "id": "26603",
+   "grupo": "telha",
+   "titulo_ldraw": "Tile  2 x  3",
+   "arquivo": "26603.dat",
+   "bricklink": "26603",
+   "largura_x": 3,
+   "largura_z": 2,
+   "altura_placas": 1,
+   "origem_min": [
+    -30.0,
+    0.0,
+    -20.0
+   ],
+   "origem_max": [
+    30.0,
+    8.0,
+    20.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "pinos_topo": [],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.99,
+   "nome_rebrickable": "Tile 2 x 3",
+   "cores": {
+    "Black": 1120,
+    "Light Bluish Gray": 1099,
+    "White": 962,
+    "Dark Bluish Gray": 591,
+    "Tan": 492,
+    "Red": 420,
+    "Dark Tan": 367,
+    "Reddish Brown": 327,
+    "Dark Blue": 276,
+    "Dark Red": 211,
+    "Yellow": 206,
+    "Medium Nougat": 182,
+    "Blue": 165,
+    "Medium Blue": 117,
+    "Green": 107,
+    "Medium Azure": 106,
+    "Orange": 92,
+    "Bright Light Orange": 61,
+    "Bright Green": 51,
+    "Bright Pink": 29,
+    "Sand Blue": 27,
+    "Magenta": 26,
+    "Nougat": 25,
+    "Dark Azure": 22,
+    "Light Nougat": 15,
+    "Lime": 4,
+    "Bright Light Blue": 4
+   }
+  },
+  "87079": {
+   "id": "87079",
+   "grupo": "telha",
+   "titulo_ldraw": "Tile  2 x  4",
+   "arquivo": "87079.dat",
+   "bricklink": "87079",
+   "largura_x": 4,
+   "largura_z": 2,
+   "altura_placas": 1,
+   "origem_min": [
+    -40.0,
+    0.0,
+    -20.0
+   ],
+   "origem_max": [
+    40.0,
+    8.0,
+    20.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "pinos_topo": [],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 1.32,
+   "nome_rebrickable": "Tile 2 x 4 with Groove",
+   "cores": {
+    "Light Bluish Gray": 3509,
+    "Black": 3129,
+    "White": 2255,
+    "Dark Bluish Gray": 2125,
+    "Reddish Brown": 887,
+    "Tan": 875,
+    "Red": 871,
+    "Yellow": 746,
+    "Dark Blue": 652,
+    "Blue": 524,
+    "Dark Tan": 473,
+    "Green": 370,
+    "Dark Red": 354,
+    "Medium Azure": 353,
+    "Orange": 301,
+    "Medium Nougat": 299,
+    "Magenta": 263,
+    "Bright Light Orange": 218,
+    "Dark Orange": 198,
+    "Sand Green": 197,
+    "Bright Light Yellow": 184,
+    "Dark Turquoise": 174,
+    "Lime": 160,
+    "Sand Blue": 157,
+    "Medium Lavender": 152,
+    "Olive Green": 129,
+    "Dark Azure": 121,
+    "Bright Pink": 114,
+    "Bright Green": 90,
+    "Dark Pink": 77,
+    "Dark Green": 56,
+    "Bright Light Blue": 50,
+    "Light Nougat": 31,
+    "Medium Blue": 24,
+    "Dark Brown": 9,
+    "Coral": 1
+   }
+  },
+  "98138": {
+   "id": "98138",
+   "grupo": "telha",
+   "titulo_ldraw": "Tile  1 x  1 Round with Groove",
+   "arquivo": "98138.dat",
+   "bricklink": "98138",
+   "largura_x": 1,
+   "largura_z": 1,
+   "altura_placas": 1,
+   "origem_min": [
+    -10.0,
+    0.0,
+    -10.0
+   ],
+   "origem_max": [
+    10.0,
+    8.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ]
+   ],
+   "pinos_topo": [],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.165,
+   "nome_rebrickable": "Tile Round 1 x 1",
+   "cores": {
+    "Black": 4425,
+    "White": 4109,
+    "Light Bluish Gray": 3175,
+    "Dark Turquoise": 2428,
+    "Medium Azure": 2415,
+    "Trans-Clear": 2311,
+    "Trans-Red": 1970,
+    "Dark Blue": 1902,
+    "Tan": 1869,
+    "Lime": 1641,
+    "Trans-Light Blue": 1554,
+    "Yellow": 1482,
+    "Trans-Orange": 1427,
+    "Bright Light Orange": 1421,
+    "Dark Bluish Gray": 1391,
+    "Red": 1361,
+    "Reddish Brown": 1207,
+    "Light Nougat": 1201,
+    "Bright Pink": 1195,
+    "Trans-Yellow": 1187,
+    "Orange": 1144,
+    "Medium Nougat": 1098,
+    "Dark Pink": 1082,
+    "Bright Green": 1039,
+    "Dark Brown": 992,
+    "Coral": 882,
+    "Dark Red": 672,
+    "Dark Tan": 591,
+    "Pearl Gold": 561,
+    "Olive Green": 431,
+    "Dark Orange": 424,
+    "Blue": 418,
+    "Bright Light Yellow": 341,
+    "Flat Silver": 320,
+    "Nougat": 317,
+    "Sand Blue": 286,
+    "Medium Blue": 269,
+    "Magenta": 226,
+    "Dark Azure": 175,
+    "Green": 96,
+    "Medium Lavender": 77,
+    "Bright Light Blue": 60,
+    "Dark Green": 53
+   }
+  },
+  "14769": {
+   "id": "14769",
+   "grupo": "telha",
+   "titulo_ldraw": "Tile  2 x  2 Round with Round Underside Stud",
+   "arquivo": "14769.dat",
+   "bricklink": "14769",
+   "largura_x": 2,
+   "largura_z": 2,
+   "altura_placas": 1,
+   "origem_min": [
+    -20.001,
+    0.0,
+    -20.001
+   ],
+   "origem_max": [
+    20.001,
+    8.0,
+    20.001
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "pinos_topo": [],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.66,
+   "nome_rebrickable": "Tile Round 2 x 2 with Bottom Stud Holder",
+   "cores": {
+    "Light Bluish Gray": 1011,
+    "White": 832,
+    "Dark Bluish Gray": 514,
+    "Black": 501,
+    "Yellow": 376,
+    "Red": 357,
+    "Pearl Gold": 322,
+    "Tan": 292,
+    "Reddish Brown": 259,
+    "Lime": 181,
+    "Medium Azure": 145,
+    "Medium Nougat": 143,
+    "Orange": 137,
+    "Bright Green": 103,
+    "Medium Lavender": 100,
+    "Bright Pink": 98,
+    "Bright Light Orange": 93,
+    "Blue": 84,
+    "Coral": 80,
+    "Dark Tan": 42,
+    "Sand Green": 41,
+    "Green": 39,
+    "Dark Blue": 39,
+    "Dark Azure": 39,
+    "Bright Light Yellow": 34,
+    "Dark Pink": 31,
+    "Dark Green": 20,
+    "Dark Red": 18,
+    "Flat Silver": 4,
+    "Bright Light Blue": 4,
+    "Olive Green": 3,
+    "Dark Turquoise": 2,
+    "Sand Blue": 2
+   }
+  },
+  "54200": {
+   "id": "54200",
+   "grupo": "rampa",
+   "titulo_ldraw": "Slope Brick 31  1 x  1 x  0.667",
+   "arquivo": "54200.dat",
+   "bricklink": "54200",
+   "largura_x": 1,
+   "largura_z": 1,
+   "altura_placas": 2,
+   "origem_min": [
+    -10.0,
+    -15.6,
+    -10.0
+   ],
+   "origem_max": [
+    10.0,
+    0.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ]
+   ],
+   "pinos_topo": [],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ]
+   ],
+   "rampa_desce_para": "-z",
+   "massa_g_estimada": 0.23,
+   "nome_rebrickable": "Brick Sloped 30° 1 x 1 x 2/3 (Cheese Slope)",
+   "cores": {
+    "Black": 5773,
+    "White": 5465,
+    "Light Bluish Gray": 4941,
+    "Dark Bluish Gray": 4855,
+    "Tan": 3176,
+    "Reddish Brown": 2891,
+    "Red": 2334,
+    "Trans-Clear": 2062,
+    "Yellow": 1673,
+    "Dark Tan": 1514,
+    "Trans-Orange": 1363,
+    "Dark Blue": 1237,
+    "Dark Green": 1224,
+    "Trans-Light Blue": 1189,
+    "Green": 1109,
+    "Trans-Red": 977,
+    "Olive Green": 877,
+    "Blue": 860,
+    "Dark Red": 811,
+    "Sand Green": 783,
+    "Orange": 772,
+    "Trans-Yellow": 765,
+    "Lime": 700,
+    "Dark Brown": 611,
+    "Medium Nougat": 523,
+    "Pearl Gold": 514,
+    "Bright Light Orange": 500,
+    "Dark Orange": 423,
+    "Sand Blue": 400,
+    "Medium Azure": 339,
+    "Bright Pink": 276,
+    "Dark Azure": 243,
+    "Dark Pink": 225,
+    "Dark Turquoise": 224,
+    "Medium Blue": 210,
+    "Bright Light Blue": 180,
+    "Magenta": 162,
+    "Bright Light Yellow": 143,
+    "Coral": 102,
+    "Light Nougat": 102,
+    "Medium Lavender": 77,
+    "Bright Green": 71,
+    "Flat Silver": 10
+   }
+  },
+  "85984": {
+   "id": "85984",
+   "grupo": "rampa",
+   "titulo_ldraw": "Slope Brick 31  1 x  2 x  0.667",
+   "arquivo": "85984.dat",
+   "bricklink": "85984",
+   "largura_x": 2,
+   "largura_z": 1,
+   "altura_placas": 2,
+   "origem_min": [
+    -20.0,
+    -15.6,
+    -10.0
+   ],
+   "origem_max": [
+    20.0,
+    0.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "pinos_topo": [],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "rampa_desce_para": "-z",
+   "massa_g_estimada": 0.46,
+   "nome_rebrickable": "Brick Sloped 30° 1 x 2 x 2/3",
+   "cores": {
+    "Black": 4402,
+    "Light Bluish Gray": 3514,
+    "White": 3320,
+    "Dark Bluish Gray": 2833,
+    "Tan": 1785,
+    "Red": 1514,
+    "Reddish Brown": 1200,
+    "Dark Tan": 861,
+    "Yellow": 819,
+    "Blue": 798,
+    "Dark Blue": 667,
+    "Dark Red": 523,
+    "Bright Light Orange": 361,
+    "Orange": 358,
+    "Green": 351,
+    "Dark Brown": 337,
+    "Medium Nougat": 328,
+    "Dark Orange": 292,
+    "Olive Green": 277,
+    "Dark Turquoise": 244,
+    "Lime": 238,
+    "Dark Green": 208,
+    "Sand Green": 208,
+    "Dark Azure": 200,
+    "Medium Lavender": 154,
+    "Medium Azure": 154,
+    "Bright Pink": 135,
+    "Bright Green": 132,
+    "Dark Pink": 106,
+    "Magenta": 103,
+    "Bright Light Yellow": 103,
+    "Pearl Gold": 37,
+    "Bright Light Blue": 31,
+    "Sand Blue": 22,
+    "Light Nougat": 19,
+    "Medium Blue": 15,
+    "Nougat": 4
+   }
+  },
+  "3040b": {
+   "id": "3040b",
+   "grupo": "rampa",
+   "titulo_ldraw": "Slope Brick 45  2 x  1",
+   "arquivo": "3040b.dat",
+   "bricklink": "3040",
+   "largura_x": 1,
+   "largura_z": 2,
+   "altura_placas": 3,
+   "origem_min": [
+    -10.0,
+    0.0,
+    -30.0
+   ],
+   "origem_max": [
+    10.0,
+    24.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     1
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "rampa_desce_para": "-z",
+   "massa_g_estimada": 0.59,
+   "nome_rebrickable": "Brick Sloped 45° 2 x 1 with Bottom Pin",
+   "cores": {
+    "Dark Bluish Gray": 3374,
+    "Black": 3281,
+    "White": 3172,
+    "Light Bluish Gray": 2690,
+    "Red": 1905,
+    "Tan": 1544,
+    "Yellow": 1121,
+    "Orange": 1018,
+    "Dark Tan": 1016,
+    "Blue": 1015,
+    "Reddish Brown": 976,
+    "Green": 924,
+    "Dark Brown": 558,
+    "Dark Red": 441,
+    "Dark Green": 439,
+    "Olive Green": 428,
+    "Dark Orange": 318,
+    "Sand Green": 308,
+    "Dark Blue": 303,
+    "Medium Nougat": 281,
+    "Trans-Orange": 262,
+    "Magenta": 211,
+    "Bright Pink": 211,
+    "Dark Azure": 196,
+    "Lime": 189,
+    "Medium Azure": 183,
+    "Medium Lavender": 177,
+    "Bright Light Orange": 161,
+    "Sand Blue": 155,
+    "Medium Blue": 97,
+    "Trans-Light Blue": 85,
+    "Trans-Clear": 75,
+    "Bright Green": 68,
+    "Dark Pink": 53,
+    "Bright Light Blue": 43,
+    "Trans-Red": 28,
+    "Dark Turquoise": 20,
+    "Trans-Yellow": 12,
+    "Nougat": 0
+   }
+  },
+  "3039": {
+   "id": "3039",
+   "grupo": "rampa",
+   "titulo_ldraw": "Slope Brick 45  2 x  2",
+   "arquivo": "3039.dat",
+   "bricklink": "3039",
+   "largura_x": 2,
+   "largura_z": 2,
+   "altura_placas": 3,
+   "origem_min": [
+    -20.0,
+    0.0,
+    -30.0
+   ],
+   "origem_max": [
+    20.0,
+    24.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "rampa_desce_para": "-z",
+   "massa_g_estimada": 1.18,
+   "nome_rebrickable": "Brick Sloped 45° 2 x 2",
+   "cores": {
+    "Black": 2568,
+    "Red": 2471,
+    "Dark Bluish Gray": 1767,
+    "White": 1653,
+    "Blue": 1352,
+    "Light Bluish Gray": 1243,
+    "Orange": 1051,
+    "Yellow": 1010,
+    "Trans-Clear": 890,
+    "Tan": 861,
+    "Reddish Brown": 742,
+    "Green": 610,
+    "Dark Blue": 600,
+    "Dark Red": 352,
+    "Dark Tan": 279,
+    "Dark Orange": 196,
+    "Lime": 163,
+    "Dark Green": 151,
+    "Bright Light Orange": 151,
+    "Sand Green": 145,
+    "Trans-Light Blue": 132,
+    "Medium Azure": 125,
+    "Magenta": 119,
+    "Dark Turquoise": 118,
+    "Medium Lavender": 91,
+    "Medium Nougat": 76,
+    "Trans-Red": 53,
+    "Medium Blue": 46,
+    "Olive Green": 43,
+    "Dark Azure": 22,
+    "Bright Light Blue": 19,
+    "Trans-Yellow": 16,
+    "Bright Pink": 10,
+    "Pearl Gold": 8,
+    "Sand Blue": 8,
+    "Light Nougat": 6
+   }
+  },
+  "3038": {
+   "id": "3038",
+   "grupo": "rampa",
+   "titulo_ldraw": "Slope Brick 45  2 x  3",
+   "arquivo": "3038.dat",
+   "bricklink": "3038",
+   "largura_x": 3,
+   "largura_z": 2,
+   "altura_placas": 3,
+   "origem_min": [
+    -30.0,
+    0.0,
+    -30.0
+   ],
+   "origem_max": [
+    30.0,
+    24.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "rampa_desce_para": "-z",
+   "massa_g_estimada": 1.77,
+   "nome_rebrickable": "Brick Sloped 45° 2 x 3",
+   "cores": {
+    "Black": 499,
+    "Red": 447,
+    "White": 277,
+    "Light Bluish Gray": 208,
+    "Dark Bluish Gray": 168,
+    "Blue": 129,
+    "Dark Blue": 88,
+    "Trans-Clear": 36,
+    "Yellow": 23,
+    "Green": 14,
+    "Dark Red": 13,
+    "Medium Lavender": 12,
+    "Dark Green": 8,
+    "Dark Pink": 4,
+    "Tan": 2,
+    "Reddish Brown": 2,
+    "Dark Orange": 1,
+    "Dark Tan": 0
+   }
+  },
+  "3037": {
+   "id": "3037",
+   "grupo": "rampa",
+   "titulo_ldraw": "Slope Brick 45  2 x  4",
+   "arquivo": "3037.dat",
+   "bricklink": "3037",
+   "largura_x": 4,
+   "largura_z": 2,
+   "altura_placas": 3,
+   "origem_min": [
+    -40.0,
+    0.0,
+    -30.0
+   ],
+   "origem_max": [
+    40.0,
+    24.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "rampa_desce_para": "-z",
+   "massa_g_estimada": 2.36,
+   "nome_rebrickable": "Brick Sloped 45° 2 x 4",
+   "cores": {
+    "Red": 2226,
+    "Black": 1428,
+    "White": 841,
+    "Blue": 581,
+    "Light Bluish Gray": 387,
+    "Dark Bluish Gray": 371,
+    "Dark Blue": 267,
+    "Dark Red": 259,
+    "Yellow": 256,
+    "Trans-Clear": 137,
+    "Tan": 125,
+    "Dark Orange": 120,
+    "Magenta": 103,
+    "Green": 96,
+    "Reddish Brown": 95,
+    "Medium Lavender": 35,
+    "Olive Green": 30,
+    "Medium Azure": 19,
+    "Sand Green": 18,
+    "Bright Light Orange": 16,
+    "Sand Blue": 12,
+    "Orange": 5,
+    "Dark Turquoise": 3,
+    "Dark Green": 2,
+    "Medium Blue": 2,
+    "Bright Light Blue": 2
+   }
+  },
+  "4286": {
+   "id": "4286",
+   "grupo": "rampa",
+   "titulo_ldraw": "Slope Brick 33  3 x  1",
+   "arquivo": "4286.dat",
+   "bricklink": "4286",
+   "largura_x": 1,
+   "largura_z": 3,
+   "altura_placas": 3,
+   "origem_min": [
+    -10.0,
+    0.0,
+    -50.0
+   ],
+   "origem_max": [
+    10.0,
+    24.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     2
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "rampa_desce_para": "-z",
+   "massa_g_estimada": 0.885,
+   "nome_rebrickable": "Brick Sloped 33° 3 x 1",
+   "cores": {
+    "Black": 1578,
+    "Dark Bluish Gray": 1273,
+    "White": 1141,
+    "Light Bluish Gray": 899,
+    "Red": 810,
+    "Blue": 621,
+    "Green": 521,
+    "Reddish Brown": 469,
+    "Yellow": 452,
+    "Tan": 343,
+    "Dark Tan": 310,
+    "Dark Blue": 200,
+    "Sand Green": 177,
+    "Dark Red": 163,
+    "Bright Light Orange": 98,
+    "Dark Brown": 88,
+    "Medium Azure": 49,
+    "Orange": 36,
+    "Dark Green": 35,
+    "Magenta": 33,
+    "Medium Nougat": 29,
+    "Bright Light Blue": 29,
+    "Sand Blue": 29,
+    "Olive Green": 22,
+    "Dark Orange": 20,
+    "Medium Blue": 19,
+    "Lime": 12,
+    "Bright Pink": 4,
+    "Dark Azure": 4,
+    "Dark Turquoise": 2,
+    "Trans-Clear": 0
+   }
+  },
+  "3298": {
+   "id": "3298",
+   "grupo": "rampa",
+   "titulo_ldraw": "Slope Brick 33  3 x  2",
+   "arquivo": "3298.dat",
+   "bricklink": "3298",
+   "largura_x": 2,
+   "largura_z": 3,
+   "altura_placas": 3,
+   "origem_min": [
+    -20.0,
+    0.0,
+    -50.0
+   ],
+   "origem_max": [
+    20.0,
+    24.0,
+    10.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "rampa_desce_para": "-z",
+   "massa_g_estimada": 1.77,
+   "nome_rebrickable": "Brick Sloped 33° 3 x 2",
+   "cores": {
+    "Red": 1324,
+    "Black": 1266,
+    "White": 916,
+    "Dark Bluish Gray": 647,
+    "Blue": 551,
+    "Light Bluish Gray": 460,
+    "Yellow": 237,
+    "Reddish Brown": 232,
+    "Dark Blue": 222,
+    "Orange": 142,
+    "Dark Red": 120,
+    "Green": 119,
+    "Tan": 115,
+    "Magenta": 75,
+    "Medium Nougat": 62,
+    "Dark Azure": 30,
+    "Dark Turquoise": 28,
+    "Dark Tan": 22,
+    "Sand Blue": 18,
+    "Dark Orange": 15,
+    "Medium Blue": 10,
+    "Sand Green": 10,
+    "Bright Light Orange": 5,
+    "Olive Green": 5,
+    "Lime": 4,
+    "Medium Lavender": 3,
+    "Trans-Clear": 2,
+    "Dark Green": 0
+   }
+  },
+  "3680c02": {
+   "id": "3680c02",
+   "grupo": "movel",
+   "titulo_ldraw": "Turntable  2 x  2 Plate with Light Bluish Grey Top",
+   "arquivo": "3680c02.dat",
+   "bricklink": "3680c02",
+   "largura_x": 2,
+   "largura_z": 2,
+   "altura_placas": 1,
+   "origem_min": [
+    -20.0,
+    0.0,
+    -20.0
+   ],
+   "origem_max": [
+    20.0,
+    8.0,
+    20.0
+   ],
+   "celulas": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "pinos_topo": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "base_aceita_pinos": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "rampa_desce_para": null,
+   "massa_g_estimada": 0.66,
+   "nome_rebrickable": "Turntable 2 x 2 Plate, Light Bluish Gray Top [Complete Assembly]",
+   "cores": {
+    "Black": 15,
+    "White": 4,
+    "Blue": 3,
+    "Red": 0,
+    "Light Bluish Gray": 0,
+    "Yellow": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITULO__</title>
+<style>
+  :root { --fundo:#eef0f2; --tinta:#1d2229; --suave:#5d6672; --linha:#d5d9de; --acento:#d01012; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--fundo); color:var(--tinta);
+    font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  #palco { position:fixed; inset:0; }
+  #palco canvas { display:block; }
+  .painel { position:fixed; left:16px; top:16px; max-width:340px; background:#fff; border:1px solid var(--linha);
+    border-radius:10px; padding:14px 16px; box-shadow:0 2px 10px rgba(0,0,0,.06); }
+  .painel h1 { font-size:17px; margin:0 0 4px; }
+  .painel p { margin:0 0 10px; color:var(--suave); font-size:13px; }
+  .linha { display:flex; flex-wrap:wrap; gap:6px; margin:8px 0; }
+  button { font:inherit; font-size:13px; padding:6px 10px; border:1px solid var(--linha); background:#fff;
+    border-radius:7px; cursor:pointer; color:var(--tinta); }
+  button:hover { border-color:#9aa3ad; }
+  button[aria-pressed="true"] { background:var(--tinta); color:#fff; border-color:var(--tinta); }
+  label { font-size:13px; color:var(--suave); display:block; margin-top:6px; }
+  input[type=range] { width:100%; }
+  #etapaTxt { font-variant-numeric:tabular-nums; font-weight:600; color:var(--tinta); }
+  .dica { position:fixed; right:16px; bottom:12px; color:var(--suave); font-size:12px; }
+  body.render .painel, body.render .dica { display:none; }
+</style>
+</head>
+<body>
+<div id="palco"></div>
+<div class="painel">
+  <h1 id="titulo"></h1>
+  <p id="sub"></p>
+  <div class="linha" role="group" aria-label="Vistas">
+    <button data-vista="tres_quartos">3/4</button>
+    <button data-vista="frente">Frente</button>
+    <button data-vista="direita">Lado</button>
+    <button data-vista="costas">Costas</button>
+    <button data-vista="esquerda">Outro lado</button>
+    <button data-vista="topo">Topo</button>
+  </div>
+  <label for="etapa">Montagem: <span id="etapaTxt"></span></label>
+  <input id="etapa" type="range" min="0" value="0">
+  <div class="linha">
+    <button id="ant">◀ Etapa</button><button id="prox">Etapa ▶</button><button id="tudo">Modelo pronto</button>
+  </div>
+  <div class="linha" id="linhaGiro" hidden>
+    <button id="girar" aria-pressed="false">Girar parte móvel</button>
+  </div>
+</div>
+<div class="dica">Arraste para girar · roda do mouse para aproximar · botão direito para mover</div>
+
+<script id="dados" type="application/json">__DADOS__</script>
+<script id="biblioteca" type="application/json">__BIBLIOTECA__</script>
+<script>__BUNDLE__</script>
+<script>
+(function () {
+  const { THREE, LDrawLoader, LDrawConditionalLineMaterial, OrbitControls, RoomEnvironment } = window.LIB;
+  const D = JSON.parse(document.getElementById('dados').textContent);
+  const LIB = JSON.parse(document.getElementById('biblioteca').textContent);
+  const RENDER = location.hash.includes('render');
+  if (RENDER) document.body.classList.add('render');
+
+  const palco = document.getElementById('palco');
+  const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, alpha: true });
+  renderer.setPixelRatio(RENDER ? 1 : Math.min(2, window.devicePixelRatio));
+  renderer.setSize(window.innerWidth, window.innerHeight);
+  renderer.toneMapping = THREE.NeutralToneMapping;
+  renderer.toneMappingExposure = 1.0;
+  palco.appendChild(renderer.domElement);
+
+  const cena = new THREE.Scene();
+  cena.background = RENDER ? null : new THREE.Color(0xeef0f2); // imagens com fundo transparente
+  // sem mapa de ambiente: o reflexo dele muda com o ângulo e desbota as cores em algumas vistas
+  const luz = new THREE.DirectionalLight(0xffffff, 2.0);
+  cena.add(luz, luz.target);
+  const luz2 = new THREE.DirectionalLight(0xffffff, 0.45);
+  cena.add(luz2, luz2.target);
+  cena.add(new THREE.AmbientLight(0xffffff, 1.1));
+
+  const cam = new THREE.PerspectiveCamera(28, window.innerWidth / window.innerHeight, 1, 200000);
+  cam.up.set(0, -1, 0); // LDraw: -Y é para cima
+  const controles = new OrbitControls(cam, renderer.domElement);
+  controles.enableDamping = !RENDER;
+
+  const raiz = new THREE.Group();
+  cena.add(raiz);
+  const extras = new THREE.Group();
+  cena.add(extras);
+
+  // ---- carrega cada peça+cor uma vez e clona -------------------------------------------
+  const loader = new LDrawLoader();
+  loader.setConditionalLineMaterial(LDrawConditionalLineMaterial);
+  loader.smoothNormals = true;
+  const unicos = D.unicos; // [[arquivo, corLDraw], ...]
+  let texto = '0 FILE __unicos.ldr\n';
+  for (const [arq, cor] of unicos) texto += `1 ${cor} 0 0 0 1 0 0 0 1 0 0 0 1 ${arq}\n0 STEP\n`;
+  texto += '0 NOFILE\n' + LIB;
+
+  const prot = {};
+  const caixaLocal = {};
+  let objs = [];
+  let contorno = {};
+
+  const cores = URL.createObjectURL(new Blob([D.cores_ldconfig.join('\n') + '\n'], { type: 'text/plain' }));
+  const pronto = loader.preloadMaterials(cores).then(() => new Promise((ok, erro) => {
+    loader.parse(texto, (grupo) => {
+      const filhos = grupo.children.slice();
+      if (filhos.length !== unicos.length) {
+        erro(new Error(`esperava ${unicos.length} peças, veio ${filhos.length}`));
+        return;
+      }
+      filhos.forEach((f, k) => {
+        const chave = unicos[k][0] + '|' + unicos[k][1];
+        f.position.set(0, 0, 0); f.rotation.set(0, 0, 0); f.scale.set(1, 1, 1); f.updateMatrix();
+        prot[chave] = f;
+        caixaLocal[chave] = new THREE.Box3().setFromObject(f);
+      });
+      objs = D.pecas.map((p, i) => {
+        const chave = p.arquivo + '|' + p.cor;
+        const o = prot[chave].clone(true);
+        const m = new THREE.Matrix4().set(
+          p.M[0], p.M[1], p.M[2], p.T[0],
+          p.M[3], p.M[4], p.M[5], p.T[1],
+          p.M[6], p.M[7], p.M[8], p.T[2],
+          0, 0, 0, 1);
+        o.matrixAutoUpdate = false;
+        o.matrix.copy(m);
+        o.userData.base = m.clone();
+        o.userData.chave = chave;
+        o.userData.i = i;
+        raiz.add(o);
+        return o;
+      });
+      ok();
+    }, erro);
+  }));
+
+  // ---- utilidades ----------------------------------------------------------------------
+  const corContorno = new THREE.MeshBasicMaterial({ color: 0xffc400, side: THREE.BackSide });
+  function contornar(i, ligar) {
+    const o = objs[i];
+    if (!ligar) { if (contorno[i]) { o.remove(contorno[i]); delete contorno[i]; } return; }
+    if (contorno[i]) return;
+    const cx = caixaLocal[o.userData.chave];
+    const c = cx.getCenter(new THREE.Vector3()), t = cx.getSize(new THREE.Vector3());
+    const g = new THREE.Group();
+    const e = 5; // LDU de borda
+    const s = new THREE.Vector3((t.x + e) / t.x, (t.y + e) / t.y, (t.z + e) / t.z);
+    o.traverse((m) => {
+      if (m.isMesh) {
+        const h = new THREE.Mesh(m.geometry, corContorno);
+        h.matrixAutoUpdate = false;
+        const mm = new THREE.Matrix4().makeTranslation(c.x, c.y, c.z)
+          .multiply(new THREE.Matrix4().makeScale(s.x, s.y, s.z))
+          .multiply(new THREE.Matrix4().makeTranslation(-c.x, -c.y, -c.z))
+          .multiply(m.matrixWorld.clone().premultiply(new THREE.Matrix4().copy(o.matrixWorld).invert()));
+        h.matrix.copy(mm);
+        h.renderOrder = -1;
+        g.add(h);
+      }
+    });
+    o.add(g);
+    contorno[i] = g;
+  }
+
+  function seta(origem, dir, comp, cor) {
+    const g = new THREE.Group();
+    const mat = new THREE.MeshStandardMaterial({ color: cor || 0xd01012, roughness: 0.5 });
+    const r = 3.2, cab = 16;
+    const haste = new THREE.Mesh(new THREE.CylinderGeometry(r, r, comp - cab, 20), mat);
+    haste.position.y = (comp - cab) / 2;
+    const ponta = new THREE.Mesh(new THREE.ConeGeometry(r * 3, cab, 24), mat);
+    ponta.position.y = comp - cab / 2;
+    g.add(haste, ponta);
+    const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir.clone().normalize());
+    g.quaternion.copy(q);
+    g.position.copy(origem);
+    extras.add(g);
+    return g;
+  }
+
+  function caixaDe(indices) {
+    const b = new THREE.Box3();
+    for (const i of indices) { objs[i].updateMatrixWorld(true); b.expandByObject(objs[i]); }
+    return b;
+  }
+
+  const VISTAS = {
+    frente: [0, -0.35, -1], direita: [1, -0.35, 0], costas: [0, -0.35, 1], esquerda: [-1, -0.35, 0],
+    tres_quartos: [0.75, -0.6, -1], tres_quartos_esq: [-0.75, -0.6, -1],
+    tres_quartos_costas: [0.75, -0.6, 1], tres_quartos_costas_esq: [-0.75, -0.6, 1], topo: [0.0001, -1, -0.25],
+    de_baixo: [0.6, 0.8, -1],
+  };
+
+  function enquadrar(vista, caixa, margem) {
+    const c = caixa.getCenter(new THREE.Vector3());
+    const r = Math.max(caixa.getSize(new THREE.Vector3()).length() / 2, 30);
+    const d = new THREE.Vector3(...VISTAS[vista]).normalize();
+    const dist = (r * (margem || 1.12)) / Math.sin(THREE.MathUtils.degToRad(cam.fov / 2)) / Math.min(1, cam.aspect);
+    cam.position.copy(c).addScaledVector(d, dist);
+    cam.near = dist / 50; cam.far = dist * 10; cam.updateProjectionMatrix();
+    controles.target.copy(c);
+    cam.lookAt(c);
+    // luz principal acima e à esquerda da câmera, luz de preenchimento à direita: igual em todas as vistas
+    cam.updateMatrixWorld(true);
+    const dir = new THREE.Vector3().setFromMatrixColumn(cam.matrixWorld, 0);
+    const cima = new THREE.Vector3().setFromMatrixColumn(cam.matrixWorld, 1);
+    luz.position.copy(cam.position).addScaledVector(cima, dist * 0.9).addScaledVector(dir, -dist * 0.5);
+    luz.target.position.copy(c); luz.target.updateMatrixWorld();
+    luz2.position.copy(cam.position).addScaledVector(dir, dist * 0.9).addScaledVector(cima, -dist * 0.2);
+    luz2.target.position.copy(c); luz2.target.updateMatrixWorld();
+  }
+
+  function tamanho(w, h) {
+    renderer.setSize(w, h, false);
+    renderer.domElement.style.width = w + 'px';
+    renderer.domElement.style.height = h + 'px';
+    cam.aspect = w / h; cam.updateProjectionMatrix();
+  }
+
+  // visibilidade de cada peça nova: renderiza com cor única por peça e conta pixels
+  function contarVisiveis(novas, w, h) {
+    const alvo = new THREE.WebGLRenderTarget(w, h);
+    const guardado = [];
+    const preto = new THREE.MeshBasicMaterial({ color: 0x000000 });
+    const mapa = new Map(novas.map((i, k) => [i, k + 1]));
+    objs.forEach((o, i) => {
+      if (!o.visible) return;
+      const k = mapa.get(i) || 0;
+      const mat = k ? new THREE.MeshBasicMaterial({ color: new THREE.Color((k & 255) / 255, ((k >> 8) & 255) / 255, 0.5) }) : preto;
+      o.traverse((m) => {
+        if (m.isMesh) { guardado.push([m, m.material]); m.material = mat; }
+        else if (m.isLineSegments || m.isLine) { guardado.push([m, null, m.visible]); m.visible = false; }
+      });
+    });
+    const vExtras = extras.visible; extras.visible = false;
+    const fundo = cena.background; cena.background = new THREE.Color(0, 0, 0);
+    const tm = renderer.toneMapping; renderer.toneMapping = THREE.NoToneMapping;
+    renderer.setRenderTarget(alvo); renderer.render(cena, cam); renderer.setRenderTarget(null);
+    renderer.toneMapping = tm; cena.background = fundo; extras.visible = vExtras;
+    for (const g of guardado) { if (g[1]) g[0].material = g[1]; else g[0].visible = g[2]; }
+    const px = new Uint8Array(w * h * 4);
+    renderer.readRenderTargetPixels(alvo, 0, 0, w, h, px);
+    alvo.dispose();
+    const cont = {};
+    for (const i of novas) cont[i] = 0;
+    for (let p = 0; p < px.length; p += 4) {
+      if (px[p + 2] > 100 && px[p + 2] < 155) {
+        const k = Math.round(px[p] / 1) + (Math.round(px[p + 1]) << 8);
+        if (k > 0 && k <= novas.length) cont[novas[k - 1]]++;
+      }
+    }
+    return cont;
+  }
+
+  function aplicarGiro(estado) {
+    for (const mv of (D.moveis || [])) {
+      const ang = (estado && estado[mv.base]) || 0;
+      const t = new THREE.Matrix4().makeTranslation(mv.eixo[0], 0, mv.eixo[1])
+        .multiply(new THREE.Matrix4().makeRotationY(ang))
+        .multiply(new THREE.Matrix4().makeTranslation(-mv.eixo[0], 0, -mv.eixo[1]));
+      for (const i of mv.giram) objs[i].matrix.copy(objs[i].userData.base).premultiply(t);
+    }
+  }
+
+  // ---- API usada pelo gerador de imagens e do manual --------------------------------------
+  // cfg: {visiveis, novas, setas:[{indices, de:'cima'|'baixo', levantar}], vista:'auto'|nome,
+  //       largura, altura, destaque:true, giro:{base:ang}}
+  function mostrar(cfg) {
+    const vis = new Set(cfg.visiveis || objs.map((_, i) => i));
+    objs.forEach((o, i) => { o.visible = vis.has(i); o.matrix.copy(o.userData.base); });
+    aplicarGiro(cfg.giro);
+    for (const k of Object.keys(contorno)) contornar(+k, false);
+    extras.clear();
+    const novas = cfg.novas || [];
+    // levanta submontagens que entram como bloco (mostra de onde vêm)
+    for (const s of (cfg.setas || [])) {
+      if (s.levantar) {
+        const dy = s.de === 'baixo' ? s.levantar : -s.levantar;
+        for (const i of s.indices) objs[i].matrix.premultiply(new THREE.Matrix4().makeTranslation(0, dy, 0));
+      }
+    }
+    if (cfg.destaque !== false) for (const i of novas) contornar(i, true);
+    // setas
+    for (const s of (cfg.setas || [])) {
+      const b = caixaDe(s.indices);
+      const c = b.getCenter(new THREE.Vector3());
+      const comp = Math.max(46, Math.min(90, b.getSize(new THREE.Vector3()).y * 0.9 + 30));
+      if (s.de === 'baixo') seta(new THREE.Vector3(c.x, b.max.y + 8 + comp, c.z), new THREE.Vector3(0, -1, 0), comp);
+      else seta(new THREE.Vector3(c.x, b.min.y - 8 - comp, c.z), new THREE.Vector3(0, 1, 0), comp);
+    }
+    const w = cfg.largura || 1200, h = cfg.altura || 900;
+    tamanho(w, h);
+    let caixa = caixaDe([...vis]);
+    // aproxima: enquadra as peças novas com uma margem de contexto (como nos manuais oficiais)
+    if (novas.length && cfg.aproximar !== false) {
+      const tudo = caixa.clone();
+      const foco = caixaDe(novas);
+      const m = Math.max(90, tudo.getSize(new THREE.Vector3()).length() * 0.22);
+      foco.expandByScalar(m);
+      caixa = foco.intersect(tudo).union(caixaDe(novas));
+    }
+    extras.updateMatrixWorld(true);
+    if (extras.children.length) caixa.expandByObject(extras);
+    let vista = cfg.vista || 'tres_quartos';
+    let contagem = {};
+    if (novas.length) {
+      const candidatas = vista === 'auto'
+        ? (cfg.preferidas || ['tres_quartos', 'tres_quartos_esq', 'tres_quartos_costas', 'tres_quartos_costas_esq', 'de_baixo'])
+        : [vista];
+      const BOM = cfg.pixels_bons || 25; // em 300 px de largura; a 1a vista preferida fica se passar disso
+      let melhor = null;
+      for (const v of candidatas) {
+        enquadrar(v, caixa, cfg.margem);
+        const ct = contarVisiveis(novas, 300, Math.round(300 * h / w));
+        const minimo = Math.min(...novas.map((i) => ct[i]));
+        if (minimo >= BOM) { melhor = { v, minimo, ct }; break; }
+        if (!melhor || minimo > melhor.minimo) melhor = { v, minimo, ct };
+      }
+      vista = melhor.v; contagem = melhor.ct;
+    }
+    if (vista === 'auto') vista = 'tres_quartos';
+    enquadrar(vista, caixa, cfg.margem);
+    renderer.render(cena, cam);
+    return { vista, visibilidade: contagem, imagem: renderer.domElement.toDataURL('image/png') };
+  }
+
+  function miniatura(chave, w, h) {
+    objs.forEach((o) => (o.visible = false));
+    extras.clear();
+    for (const k of Object.keys(contorno)) contornar(+k, false);
+    const o = prot[chave].clone(true);
+    o.matrixAutoUpdate = true; o.position.set(0, 0, 0); o.updateMatrixWorld(true);
+    cena.add(o);
+    tamanho(w || 240, h || 240);
+    const b = new THREE.Box3().setFromObject(o);
+    enquadrar('tres_quartos', b, 1.02);
+    renderer.render(cena, cam);
+    const url = renderer.domElement.toDataURL('image/png');
+    cena.remove(o);
+    return url;
+  }
+
+  window.API = { pronto, mostrar, miniatura, total: () => objs.length };
+
+  // ---- modo interativo -------------------------------------------------------------------
+  if (RENDER) return;
+  document.getElementById('titulo').textContent = D.titulo;
+  document.getElementById('sub').textContent = D.resumo;
+  const slider = document.getElementById('etapa');
+  const roteiro = D.roteiro;
+  slider.max = roteiro.length;
+  let etapaAtual = roteiro.length;
+  let vistaAtual = 'tres_quartos';
+  let girando = false, ang = 0;
+
+  function visiveisAte(k) {
+    if (k >= roteiro.length) return objs.map((_, i) => i);
+    return roteiro[k].visiveis;
+  }
+  function desenhar(reenquadrar) {
+    const vis = new Set(visiveisAte(etapaAtual));
+    objs.forEach((o, i) => { o.visible = vis.has(i); o.matrix.copy(o.userData.base); });
+    for (const k of Object.keys(contorno)) contornar(+k, false);
+    extras.clear();
+    if (etapaAtual < roteiro.length) for (const i of roteiro[etapaAtual].novas) contornar(i, true);
+    const estado = {};
+    for (const mv of (D.moveis || [])) estado[mv.base] = ang;
+    aplicarGiro(estado);
+    if (reenquadrar) enquadrar(vistaAtual, caixaDe([...vis]));
+    const t = etapaAtual >= roteiro.length ? 'modelo pronto'
+      : `${etapaAtual + 1} de ${roteiro.length} — ${roteiro[etapaAtual].titulo}`;
+    document.getElementById('etapaTxt').textContent = t;
+    slider.value = etapaAtual;
+  }
+  slider.addEventListener('input', () => { etapaAtual = +slider.value; desenhar(false); });
+  document.getElementById('ant').onclick = () => { etapaAtual = Math.max(0, etapaAtual - 1); desenhar(false); };
+  document.getElementById('prox').onclick = () => { etapaAtual = Math.min(roteiro.length, etapaAtual + 1); desenhar(false); };
+  document.getElementById('tudo').onclick = () => { etapaAtual = roteiro.length; desenhar(true); };
+  document.querySelectorAll('[data-vista]').forEach((b) => b.onclick = () => {
+    vistaAtual = b.dataset.vista; desenhar(true);
+  });
+  if ((D.moveis || []).length) {
+    document.getElementById('linhaGiro').hidden = false;
+    const bg = document.getElementById('girar');
+    bg.onclick = () => { girando = !girando; bg.setAttribute('aria-pressed', String(girando)); };
+  }
+  window.addEventListener('resize', () => tamanho(window.innerWidth, window.innerHeight));
+  pronto.then(() => {
+    tamanho(window.innerWidth, window.innerHeight);
+    desenhar(true);
+    const laco = () => {
+      if (girando) { ang += 0.015; desenhar(false); }
+      controles.update();
+      renderer.render(cena, cam);
+      requestAnimationFrame(laco);
+    };
+    laco();
+  }).catch((e) => { document.getElementById('sub').textContent = 'Erro ao carregar: ' + e.message; });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,398 @@
+{
+ "Black": {
+  "nome": "Black",
+  "nome_pt": "Preto",
+  "rebrickable": 0,
+  "ldraw": 0,
+  "bricklink": 11,
+  "rgb": "#05131D",
+  "transparente": false
+ },
+ "White": {
+  "nome": "White",
+  "nome_pt": "Branco",
+  "rebrickable": 15,
+  "ldraw": 15,
+  "bricklink": 1,
+  "rgb": "#FFFFFF",
+  "transparente": false
+ },
+ "Light Bluish Gray": {
+  "nome": "Light Bluish Gray",
+  "nome_pt": "Cinza-claro",
+  "rebrickable": 71,
+  "ldraw": 71,
+  "bricklink": 86,
+  "rgb": "#A0A5A9",
+  "transparente": false
+ },
+ "Dark Bluish Gray": {
+  "nome": "Dark Bluish Gray",
+  "nome_pt": "Cinza-escuro",
+  "rebrickable": 72,
+  "ldraw": 72,
+  "bricklink": 85,
+  "rgb": "#6C6E68",
+  "transparente": false
+ },
+ "Red": {
+  "nome": "Red",
+  "nome_pt": "Vermelho",
+  "rebrickable": 4,
+  "ldraw": 4,
+  "bricklink": 5,
+  "rgb": "#C91A09",
+  "transparente": false
+ },
+ "Dark Red": {
+  "nome": "Dark Red",
+  "nome_pt": "Vermelho-escuro",
+  "rebrickable": 320,
+  "ldraw": 320,
+  "bricklink": 59,
+  "rgb": "#720E0F",
+  "transparente": false
+ },
+ "Yellow": {
+  "nome": "Yellow",
+  "nome_pt": "Amarelo",
+  "rebrickable": 14,
+  "ldraw": 14,
+  "bricklink": 3,
+  "rgb": "#F2CD37",
+  "transparente": false
+ },
+ "Bright Light Orange": {
+  "nome": "Bright Light Orange",
+  "nome_pt": "Laranja-claro",
+  "rebrickable": 191,
+  "ldraw": 191,
+  "bricklink": 110,
+  "rgb": "#F8BB3D",
+  "transparente": false
+ },
+ "Orange": {
+  "nome": "Orange",
+  "nome_pt": "Laranja",
+  "rebrickable": 25,
+  "ldraw": 25,
+  "bricklink": 4,
+  "rgb": "#FE8A18",
+  "transparente": false
+ },
+ "Dark Orange": {
+  "nome": "Dark Orange",
+  "nome_pt": "Laranja-escuro",
+  "rebrickable": 484,
+  "ldraw": 484,
+  "bricklink": 68,
+  "rgb": "#A95500",
+  "transparente": false
+ },
+ "Tan": {
+  "nome": "Tan",
+  "nome_pt": "Bege",
+  "rebrickable": 19,
+  "ldraw": 19,
+  "bricklink": 2,
+  "rgb": "#E4CD9E",
+  "transparente": false
+ },
+ "Dark Tan": {
+  "nome": "Dark Tan",
+  "nome_pt": "Bege-escuro",
+  "rebrickable": 28,
+  "ldraw": 28,
+  "bricklink": 69,
+  "rgb": "#958A73",
+  "transparente": false
+ },
+ "Reddish Brown": {
+  "nome": "Reddish Brown",
+  "nome_pt": "Marrom-avermelhado",
+  "rebrickable": 70,
+  "ldraw": 70,
+  "bricklink": 88,
+  "rgb": "#582A12",
+  "transparente": false
+ },
+ "Dark Brown": {
+  "nome": "Dark Brown",
+  "nome_pt": "Marrom-escuro",
+  "rebrickable": 308,
+  "ldraw": 308,
+  "bricklink": 120,
+  "rgb": "#352100",
+  "transparente": false
+ },
+ "Medium Nougat": {
+  "nome": "Medium Nougat",
+  "nome_pt": "Nougat médio",
+  "rebrickable": 84,
+  "ldraw": 84,
+  "bricklink": 150,
+  "rgb": "#AA7D55",
+  "transparente": false
+ },
+ "Nougat": {
+  "nome": "Nougat",
+  "nome_pt": "Nougat",
+  "rebrickable": 92,
+  "ldraw": 92,
+  "bricklink": 28,
+  "rgb": "#D09168",
+  "transparente": false
+ },
+ "Light Nougat": {
+  "nome": "Light Nougat",
+  "nome_pt": "Nougat-claro",
+  "rebrickable": 78,
+  "ldraw": 78,
+  "bricklink": 90,
+  "rgb": "#F6D7B3",
+  "transparente": false
+ },
+ "Green": {
+  "nome": "Green",
+  "nome_pt": "Verde",
+  "rebrickable": 2,
+  "ldraw": 2,
+  "bricklink": 6,
+  "rgb": "#237841",
+  "transparente": false
+ },
+ "Dark Green": {
+  "nome": "Dark Green",
+  "nome_pt": "Verde-escuro",
+  "rebrickable": 288,
+  "ldraw": 288,
+  "bricklink": 80,
+  "rgb": "#184632",
+  "transparente": false
+ },
+ "Bright Green": {
+  "nome": "Bright Green",
+  "nome_pt": "Verde-vivo",
+  "rebrickable": 10,
+  "ldraw": 10,
+  "bricklink": 36,
+  "rgb": "#4B9F4A",
+  "transparente": false
+ },
+ "Lime": {
+  "nome": "Lime",
+  "nome_pt": "Verde-limão",
+  "rebrickable": 27,
+  "ldraw": 27,
+  "bricklink": 34,
+  "rgb": "#BBE90B",
+  "transparente": false
+ },
+ "Sand Green": {
+  "nome": "Sand Green",
+  "nome_pt": "Verde-areia",
+  "rebrickable": 378,
+  "ldraw": 378,
+  "bricklink": 48,
+  "rgb": "#A0BCAC",
+  "transparente": false
+ },
+ "Olive Green": {
+  "nome": "Olive Green",
+  "nome_pt": "Verde-oliva",
+  "rebrickable": 326,
+  "ldraw": 330,
+  "bricklink": 155,
+  "rgb": "#9B9A5A",
+  "transparente": false
+ },
+ "Blue": {
+  "nome": "Blue",
+  "nome_pt": "Azul",
+  "rebrickable": 1,
+  "ldraw": 1,
+  "bricklink": 7,
+  "rgb": "#0055BF",
+  "transparente": false
+ },
+ "Dark Blue": {
+  "nome": "Dark Blue",
+  "nome_pt": "Azul-escuro",
+  "rebrickable": 272,
+  "ldraw": 272,
+  "bricklink": 63,
+  "rgb": "#0A3463",
+  "transparente": false
+ },
+ "Medium Blue": {
+  "nome": "Medium Blue",
+  "nome_pt": "Azul-médio",
+  "rebrickable": 73,
+  "ldraw": 73,
+  "bricklink": 42,
+  "rgb": "#5A93DB",
+  "transparente": false
+ },
+ "Medium Azure": {
+  "nome": "Medium Azure",
+  "nome_pt": "Azul-celeste",
+  "rebrickable": 322,
+  "ldraw": 322,
+  "bricklink": 156,
+  "rgb": "#36AEBF",
+  "transparente": false
+ },
+ "Dark Azure": {
+  "nome": "Dark Azure",
+  "nome_pt": "Azul-celeste-escuro",
+  "rebrickable": 321,
+  "ldraw": 321,
+  "bricklink": 153,
+  "rgb": "#078BC9",
+  "transparente": false
+ },
+ "Sand Blue": {
+  "nome": "Sand Blue",
+  "nome_pt": "Azul-areia",
+  "rebrickable": 379,
+  "ldraw": 379,
+  "bricklink": 55,
+  "rgb": "#6074A1",
+  "transparente": false
+ },
+ "Bright Light Blue": {
+  "nome": "Bright Light Blue",
+  "nome_pt": "Azul-claro",
+  "rebrickable": 212,
+  "ldraw": 212,
+  "bricklink": 105,
+  "rgb": "#9FC3E9",
+  "transparente": false
+ },
+ "Bright Light Yellow": {
+  "nome": "Bright Light Yellow",
+  "nome_pt": "Amarelo-claro",
+  "rebrickable": 226,
+  "ldraw": 226,
+  "bricklink": 103,
+  "rgb": "#FFF03A",
+  "transparente": false
+ },
+ "Bright Pink": {
+  "nome": "Bright Pink",
+  "nome_pt": "Rosa-claro",
+  "rebrickable": 29,
+  "ldraw": 29,
+  "bricklink": 104,
+  "rgb": "#E4ADC8",
+  "transparente": false
+ },
+ "Dark Pink": {
+  "nome": "Dark Pink",
+  "nome_pt": "Rosa-escuro",
+  "rebrickable": 5,
+  "ldraw": 5,
+  "bricklink": 47,
+  "rgb": "#C870A0",
+  "transparente": false
+ },
+ "Magenta": {
+  "nome": "Magenta",
+  "nome_pt": "Magenta",
+  "rebrickable": 26,
+  "ldraw": 26,
+  "bricklink": 71,
+  "rgb": "#923978",
+  "transparente": false
+ },
+ "Medium Lavender": {
+  "nome": "Medium Lavender",
+  "nome_pt": "Lavanda",
+  "rebrickable": 30,
+  "ldraw": 30,
+  "bricklink": 157,
+  "rgb": "#AC78BA",
+  "transparente": false
+ },
+ "Trans-Clear": {
+  "nome": "Trans-Clear",
+  "nome_pt": "Transparente",
+  "rebrickable": 47,
+  "ldraw": 47,
+  "bricklink": 12,
+  "rgb": "#FCFCFC",
+  "transparente": true
+ },
+ "Trans-Red": {
+  "nome": "Trans-Red",
+  "nome_pt": "Vermelho transparente",
+  "rebrickable": 36,
+  "ldraw": 36,
+  "bricklink": 17,
+  "rgb": "#C91A09",
+  "transparente": true
+ },
+ "Trans-Light Blue": {
+  "nome": "Trans-Light Blue",
+  "nome_pt": "Azul transparente",
+  "rebrickable": 41,
+  "ldraw": 43,
+  "bricklink": 15,
+  "rgb": "#AEEFEC",
+  "transparente": true
+ },
+ "Trans-Yellow": {
+  "nome": "Trans-Yellow",
+  "nome_pt": "Amarelo transparente",
+  "rebrickable": 46,
+  "ldraw": 46,
+  "bricklink": 19,
+  "rgb": "#F5CD2F",
+  "transparente": true
+ },
+ "Trans-Orange": {
+  "nome": "Trans-Orange",
+  "nome_pt": "Laranja transparente",
+  "rebrickable": 182,
+  "ldraw": 57,
+  "bricklink": 98,
+  "rgb": "#F08F1C",
+  "transparente": true
+ },
+ "Pearl Gold": {
+  "nome": "Pearl Gold",
+  "nome_pt": "Dourado perolado",
+  "rebrickable": 297,
+  "ldraw": 297,
+  "bricklink": 115,
+  "rgb": "#AA7F2E",
+  "transparente": false
+ },
+ "Flat Silver": {
+  "nome": "Flat Silver",
+  "nome_pt": "Prata fosco",
+  "rebrickable": 179,
+  "ldraw": 315,
+  "bricklink": 95,
+  "rgb": "#898788",
+  "transparente": false
+ },
+ "Coral": {
+  "nome": "Coral",
+  "nome_pt": "Coral",
+  "rebrickable": 1050,
+  "ldraw": 353,
+  "bricklink": 220,
+  "rgb": "#FF698F",
+  "transparente": false
+ },
+ "Dark Turquoise": {
+  "nome": "Dark Turquoise",
+  "nome_pt": "Turquesa-escuro",
+  "rebrickable": 3,
+  "ldraw": 3,
+  "bricklink": 39,
+  "rgb": "#008F9B",
+  "transparente": false
+ }
+}

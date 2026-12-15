@@ -1,0 +1,23 @@
+{
+ "nome": "Farol listrado",
+ "objeto": "farol de praia listrado (descrição)",
+ "altura_cm": 22,
+ "pecas_min": 150,
+ "pecas_max": 450,
+ "partes_moveis": "lanterna gira",
+ "uso": "exibicao",
+ "estilo": "intermediário",
+ "detalhes_obrigatorios": [
+  "listras vermelhas e brancas",
+  "galeria preta no alto",
+  "lanterna amarela"
+ ],
+ "titulos_submontagens": {
+  "principal": "Farol listrado",
+  "lanterna": "Lanterna",
+  "pre1": "Pré-montagem 1",
+  "pre2": "Pré-montagem 2",
+  "pre3": "Pré-montagem 3",
+  "pre4": "Pré-montagem 4"
+ }
+}
